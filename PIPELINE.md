@@ -43,7 +43,14 @@ The owner is non-technical and reads on a phone. He reviews every video; nothing
 
 ## Publishing
 
-Publishing needs the owner's approval for each video, in the chat, after he has seen it. A scheduled run never uploads on its own. If a posting connector is connected and he approves a specific video, upload that one with its title, description and tags, and report where it went.
+Publishing needs the owner's approval for each video, in the chat, after he has seen it. A scheduled run never uploads on its own.
+
+When he approves a specific video, upload it through the Zapier connector (YouTube connection, channel MindFuel, id UCuLmMk_VMymFUsafb5QrTUw). This path was tested on 2026-12-01 with a private upload:
+
+1. Zapier needs the file at a public web address. Commit the approved video (and thumbnail) to the `media` branch of this repository (it is a separate branch with only staged files; never put drafts there) and push.
+2. Check `https://raw.githubusercontent.com/yajujain/mindfuel/media/<file>` returns 200 with the right size.
+3. Run Zapier's YouTube "Upload Video" action with that address as `video`, plus title, description, tags, `made_for_kids: false`, and the privacy status he asked for (private, unlisted or public). Confirm first that Zapier's YouTube connection still reports the MindFuel channel.
+4. Tell him the video's link and its privacy status. Remove the file from the `media` branch afterwards if he wants.
 
 ## Credits and licences
 
