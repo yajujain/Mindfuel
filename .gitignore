@@ -1,0 +1,13 @@
+node_modules/
+*.mp4
+*.wav
+*.mp3
+*.jpg
+*.png
+audio/
+sfx/
+stills/
+work/
+events.json
+meta.json
+*.log

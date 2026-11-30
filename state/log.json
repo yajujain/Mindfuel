@@ -1,0 +1,7 @@
+{
+ "next_voice": "af_bella",
+ "videos": [
+  { "date": "2026-12-01", "format": "short", "style": "ukiyoe", "source": "Panchatantra", "story": "The Lion and the Rabbit", "voice": "af_bella", "title": "How 1 Rabbit Outsmarted the King of the Forest", "status": "approved, test" },
+  { "date": "2026-12-01", "format": "long", "style": "lightbox", "source": "Mahabharata (Vana Parva)", "story": "Yudhishthira and the Yaksha", "voice": "bm_fable", "title": "The 4 Questions That Saved the Pandavas", "status": "approved, test" }
+ ]
+}

@@ -1,0 +1,11 @@
+# MindFuel pipeline
+
+Code and instructions that turn one story into one finished YouTube video for the MindFuel channel, with no outside footage, music or voice.
+
+- `PIPELINE.md` is the procedure every scheduled run follows.
+- `setup.sh` installs the tools in a fresh workspace.
+- `examples/ukiyoe_lion_rabbit` is the approved Short ("The Lion and the Rabbit", Panchatantra, Ukiyo-e woodblock prints).
+- `examples/lightbox_yaksha` is the approved long video ("Yudhishthira and the Yaksha", Mahabharata, paper-cut lightbox).
+- `state/log.json` lists what has been made, so stories and voices rotate.
+
+Rebuild an example: `sh setup.sh`, then in its folder `python3 narrate.py`, `node render.mjs events`, `node render.mjs video 0 <duration> picture.mp4`, generate the effects listed in `score.py` with `earshot`, `python3 score.py`, and mux with ffmpeg.

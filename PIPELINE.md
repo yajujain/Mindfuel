@@ -1,0 +1,51 @@
+# MindFuel pipeline: how one run makes one video
+
+Channel: MindFuel (YouTube @mindfuelcentral). English only. Inspirational short stories with a moral.
+The owner is non-technical and reads on a phone. He reviews every video; nothing is published without his yes for that video.
+
+## Weekly plan (Asia/Kolkata)
+
+| Day | Format |
+|---|---|
+| Mon, Wed, Fri | Long video, 1920x1080, about 3 to 4 minutes (380 to 520 spoken words) |
+| Tue, Thu, Sat | Short, 1080x1920, 40 to 55 seconds (110 to 130 spoken words) |
+| Sun | nothing |
+
+## Choices that are fixed
+
+- **Style by source**
+  - Panchatantra and other animal fables: **Ukiyo-e** woodblock prints (`examples/ukiyoe_lion_rabbit`).
+  - Ramayana and Mahabharata: **Paper-cut Lightbox** silhouettes (`examples/lightbox_yaksha`). Revered figures only as respectful silhouettes, small or mid-size, never comic.
+  - Real-life stories and festival specials: Gilded Illumination, **not built yet**. Until the owner approves a test in that style, use Lightbox for real-life stories.
+- **Voices**: Kokoro `af_bella` and `bm_fable`, alternating video by video (`state/log.json` -> `next_voice`). Speed 1.0 to 1.05.
+- **Rotation of sources**: do not repeat a source two days running; over a week aim for 2 Panchatantra or fables, 2 Mahabharata, 1 Ramayana, 1 real-life.
+- **Constant identity**: a title slip near the start, the red "M" seal (Ukiyo-e) or paper strips (Lightbox), an original plucked-string score, a closing moral card.
+- Never use other people's footage, music, images or voices. Everything is drawn, scored and voiced in code.
+
+## Steps of a run
+
+1. `sh setup.sh` (installs tools; prints LEMO, KOKORO_DIR, YTSKILL). Export those three.
+2. Read `state/log.json`. Pick today's format from the weekday (Asia/Kolkata), the next voice, and a story **not in the log**.
+3. **Check the story** with a web search before scripting: epics against a named book or parva and at least two tellings; real-life stories against at least two reliable sources. Keep to well-known tellings. If the facts do not hold up, pick another story.
+4. **Script** with the youtube-agent-skill (`$YTSKILL/skills/yt-script`, `yt-package`, `yt-seo`, `yt-chapters`): five hooks scored with `hookscore.py`, keep the best; ten titles through `title.py`, keep the best; description (first two lines carry the search words, then the source, then about three hashtags); a short tag list; chapters for long videos. Skip the skill's "ship it or change it" stops. Never invent a number or a quote.
+5. **Narrate** with `narrate.py` in the example folder: one line per sentence, phonetic respelling for Sanskrit names in the spoken text only, captions keep the real spelling. It writes `meta.json` with the timing of every line; the picture is timed from it.
+6. **Draw** by copying the matching example folder to `work/<date>-<slug>/` and rewriting the story parts:
+   - Ukiyo-e: `views.js` (sheets as colour blocks plus a key block), `figs.js` (flat figures), `main.js` (timeline, camera, live figures, captions). Engine `print.js` is from lemo-opuscar (MIT); read `$LEMO/styles/ukiyoe/STYLE.md` and keep its rules.
+   - Lightbox: `main.js` (stacks of five paper layers, ladders, cast, choreography), `figs.js` (jointed silhouettes). Engine `box.js` is ours, a fast 2D rendition; read `$LEMO/styles/paper-lantern/STYLE.md` and keep its rules.
+   - Shorts are vertical: keep figures and captions above y = 1540 (the app covers the bottom).
+   - Render a few stills first (`node render.mjs stills <t>...`) and look at them. Fix what is cut off, piled up or unreadable before the full render.
+7. **Render**: `node render.mjs events`, then `node render.mjs video <t0> <t1> out.mp4` (two halves in parallel for long videos, then concat with `-c copy`).
+8. **Sound**: effects with `earshot make "..." -o file.wav` (read its first line: if it says it makes no such thing or picked something else, synthesize or drop that effect). Score and mix with `score.py` (plucked strings from `$LEMO/core/audio/pluck.py`; voice about 14 dB over the music, music ducked 8 dB under speech). Mux with `loudnorm=I=-14:TP=-1.2`.
+9. **Thumbnail**: long videos get a 1280x720 image (`thumb.mjs` renders a clean frame; add two or three words that do not repeat the title). Shorts: the opening sheet is the cover.
+10. **Check**: frames across the whole film, duration, loudness (about -14 LUFS), captions match the narration. You cannot hear: say so, and name any word that may be mispronounced.
+11. **Deliver for review**: send the video file (and thumbnail) to the owner with a short message: title, description, tags, chapters, what to listen for. Short lines, plain words.
+12. **Record**: append the video to `state/log.json`, flip `next_voice`, commit and push to this repository (`work/` is ignored; add the new project's source files under `examples/` only if they improve on the templates).
+
+## Publishing
+
+Publishing needs the owner's approval for each video, in the chat, after he has seen it. A scheduled run never uploads on its own. If a posting connector is connected and he approves a specific video, upload that one with its title, description and tags, and report where it went.
+
+## Credits and licences
+
+- Drawing engine and audio tools: lemo-opuscar by Lemomo (LemoLab), code under MIT. `examples/ukiyoe_lion_rabbit/print.js` and both `lib.js` files are adapted from it.
+- Script tools: youtube-agent-skill (MIT). Sound effects: earshot (MIT). Voice: Kokoro-82M via kokoro-onnx (Apache-2.0).
