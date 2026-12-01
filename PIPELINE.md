@@ -16,9 +16,13 @@ The owner is non-technical and reads on a phone. He reviews every video; nothing
 - **Style by source**
   - Panchatantra and other animal fables: **Ukiyo-e** woodblock prints (`examples/ukiyoe_lion_rabbit`).
   - Ramayana and Mahabharata: **Paper-cut Lightbox** silhouettes (`examples/lightbox_yaksha`). Revered figures only as respectful silhouettes, small or mid-size, never comic.
+  - Arabian Nights (One Thousand and One Nights): **Paper-cut Lightbox** silhouettes.
+  - Folk tales from around the world: **Ukiyo-e** when the tale is carried by animals, **Paper-cut Lightbox** when it is carried by people.
   - Real-life stories and festival specials: Gilded Illumination, **not built yet**. Until the owner approves a test in that style, use Lightbox for real-life stories.
 - **Voices**: Kokoro `af_bella` and `bm_fable`, alternating video by video (`state/log.json` -> `next_voice`). Speed 1.0 to 1.05.
-- **Rotation of sources**: do not repeat a source two days running; over a week aim for 2 Panchatantra or fables, 2 Mahabharata, 1 Ramayana, 1 real-life.
+- **Rotation of sources**: do not repeat a source two days running; over a week aim for one each of Panchatantra or another animal fable, Mahabharata, Ramayana, Arabian Nights, a folk tale from another part of the world, and a real-life story. Spread the folk tales across regions (Africa, East Asia, Europe, the Americas, the Middle East, the Pacific) rather than returning to one.
+- **Family-friendly only**: the owner asked for decent tales. Skip stories that turn on sex, adultery, torture or graphic killing, and tell any death plainly and briefly. Many Arabian Nights tales fail this test; choose the ones that pass (for example the Fisherman and the Jinni, Sinbad's voyages, the Ebony Horse) and leave out the frame story's violence.
+- **Tell the old tale, not a modern version**: work from the traditional story and name where it comes from (people, region or collection). Do not borrow names, scenes, songs or character designs from films, cartoons or modern retellings, and do not copy a translator's wording. For living traditions, tell the story respectfully and say whose it is; skip sacred or restricted stories.
 - **Constant identity**: a title slip near the start, the red "M" seal (Ukiyo-e) or paper strips (Lightbox), an original plucked-string score, a closing moral card.
 - Never use other people's footage, music, images or voices. Everything is drawn, scored and voiced in code.
 
