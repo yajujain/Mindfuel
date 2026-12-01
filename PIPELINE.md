@@ -16,9 +16,9 @@ The owner is non-technical and reads on a phone. He reviews every video; nothing
 - **Style by source**
   - Panchatantra and other animal fables: **Ukiyo-e** woodblock prints (`examples/ukiyoe_lion_rabbit`).
   - Ramayana and Mahabharata: **Paper-cut Lightbox** silhouettes (`examples/lightbox_yaksha`). Revered figures only as respectful silhouettes, small or mid-size, never comic.
-  - Arabian Nights (One Thousand and One Nights): **Paper-cut Lightbox** silhouettes.
+  - Arabian Nights (One Thousand and One Nights): **Gilded Illumination** miniatures (`examples/gilded_jinni_short`, approved by the owner 2026-12-01). Flat pigment with ink outlines on an ultramarine night; gold leaf (`leaf`) that shines only when a light inside the picture crosses it (`lightsAt`); captions on the vellum scroll; 30 fps. The engine is 2D and renders about 4 frames a second. Its effects are made with earshot (`sea`, `rumble`, `crack`, `clang`) plus the shared `wind`, `whoosh`, `shimmer`.
   - Folk tales from around the world: **Ukiyo-e** when the tale is carried by animals, **Paper-cut Lightbox** when it is carried by people.
-  - Real-life stories and festival specials: Gilded Illumination, **not built yet**. Until the owner approves a test in that style, use Lightbox for real-life stories.
+  - Real-life stories: **Paper-cut Lightbox**. Festival specials may use Gilded Illumination.
 - **Narrator**: Kokoro `af_bella` and `bm_fable`, alternating video by video (`state/log.json` -> `next_voice`).
 - **Character voices** (the owner approved this on 2026-12-01): lines a character speaks, in quotes, are voiced by a different Kokoro voice through the `voice` key of the direction dict. The narrator still tells everything else.
   - Cast by the character: deep and slow for kings, spirits, demons and big animals (`am_onyx`, `bm_george`, `am_fenrir`, with `lift` .90 to .95); plain and steady for a hero (`am_michael`, `bm_daniel`, `af_sarah`, `bf_emma`); light and quick for small or clever characters and children (`am_puck`, `af_nicole`, `bf_lily`, with `lift` 1.04 to 1.08).
