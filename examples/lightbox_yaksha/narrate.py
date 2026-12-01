@@ -1,9 +1,13 @@
 import json, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'tools')); from voice import speak
 import os
 KD = os.environ.get("KOKORO_DIR", os.path.expanduser("~/models/kokoro"))
 k = Kokoro(f"{KD}/kokoro.onnx", f"{KD}/voices.bin"); os.makedirs("audio", exist_ok=True)
-# [spoken text, caption text or None (= same)]
+# each line: (spoken text, caption text or None for the same, direction dict or nothing)
+# direction keys: speed, drama, lift, gain (see tools/voice.py) and gap (seconds of silence after the line).
+# Direct every line: the default is a calm storyteller; reveals are slower and lower, action is faster, speech in quotes is louder with more pitch movement.
 S = [
  [("Four of the strongest warriors alive walked up to a quiet lake.",), ("One by one, each of them fell dead.",), ("The fifth survived. And he did it without drawing a weapon.",), ("He only answered questions.",)],
  [("This story is from the Mahabharata.",), ("The five Pandava brothers were near the end of twelve years of exile in the forest.",), ("One day, chasing a deer deep into the woods, they grew desperately thirsty.",)],
@@ -17,15 +21,16 @@ S = [
  [("Strength did not save them. Skill did not save them.",), ("One man stopped, listened, and thought before he drank.",), ("When you are most thirsty for something,",), ("that is the moment to pause.", "")],
 ]
 SAY = {"Yudhishthira": "Yoodhish-tira", "Nakula": "Nuh-koola", "Sahadeva": "Suh-ha-dayva", "Bhima": "Beema", "Yaksha": "Yuk-sha", "Mahabharata": "Maha-bhaarata", "Pandava": "Paandava", "Kunti": "Koontee", "Madri": "Maadree", "Dharma": "Dhurma", "Arjuna": "Arjoona"}
+VOICE = sys.argv[1] if len(sys.argv) > 1 else "bm_fable"
 meta, sr, FPS = [], 24000, 24
 for i, sents in enumerate(S):
     parts, t, marks = [np.zeros(int(.35 * sr), np.float32)], .35, []
     for j, tup in enumerate(sents):
-        text = tup[0]; cap = tup[1] if len(tup) > 1 else text; spoken = text
+        text = tup[0]; cap = tup[1] if len(tup) > 1 and tup[1] is not None else text; d = dict(tup[2]) if len(tup) > 2 else {}; spoken = text
         for a_, b_ in SAY.items(): spoken = spoken.replace(a_, b_)
-        a, sr = k.create(spoken, voice="bm_fable", speed=1.0, lang="en-gb"); a = a.astype(np.float32); nz = np.where(np.abs(a) > .004)[0]; a = a[max(0, nz[0] - 1500): nz[-1] + 2400]
+        gap_ = d.pop("gap", None); a, sr = speak(k, spoken, VOICE, **d)
         marks.append({"text": text, "cap": cap, "start": round(t, 3), "end": round(t + len(a) / sr, 3)}); parts.append(a); t += len(a) / sr
-        gap = .5 if text.endswith("?") or len(text) < 14 else .38; parts.append(np.zeros(int(gap * sr), np.float32)); t += gap
+        gap = gap_ if gap_ is not None else (.5 if text.endswith("?") or len(text) < 14 else .38); parts.append(np.zeros(int(gap * sr), np.float32)); t += gap
     parts.append(np.zeros(int((2.6 if i == len(S) - 1 else .5) * sr), np.float32)); audio = np.concatenate(parts)
     fr = int(np.ceil(len(audio) / sr * FPS)); audio = np.concatenate([audio, np.zeros(fr * sr // FPS - len(audio), np.float32)]); sf.write(f"audio/s{i}.wav", audio, sr); meta.append({"frames": fr, "marks": marks})
     print(i, round(fr / FPS, 2), len(marks), flush=True)
