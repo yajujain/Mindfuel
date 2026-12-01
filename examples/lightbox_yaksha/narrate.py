@@ -6,7 +6,7 @@ import os
 KD = os.environ.get("KOKORO_DIR", os.path.expanduser("~/models/kokoro"))
 k = Kokoro(f"{KD}/kokoro.onnx", f"{KD}/voices.bin"); os.makedirs("audio", exist_ok=True)
 # each line: (spoken text, caption text or None for the same, direction dict or nothing)
-# direction keys: speed, drama, lift, gain (see tools/voice.py) and gap (seconds of silence after the line).
+# direction keys: speed, drama, lift, gain (see tools/voice.py), gap (seconds of silence after the line) and voice (a character's voice for a line of speech; the narrator's voice is the default).
 # Direct every line: the default is a calm storyteller; reveals are slower and lower, action is faster, speech in quotes is louder with more pitch movement.
 S = [
  [("Four of the strongest warriors alive walked up to a quiet lake.",), ("One by one, each of them fell dead.",), ("The fifth survived. And he did it without drawing a weapon.",), ("He only answered questions.",)],
@@ -28,7 +28,7 @@ for i, sents in enumerate(S):
     for j, tup in enumerate(sents):
         text = tup[0]; cap = tup[1] if len(tup) > 1 and tup[1] is not None else text; d = dict(tup[2]) if len(tup) > 2 else {}; spoken = text
         for a_, b_ in SAY.items(): spoken = spoken.replace(a_, b_)
-        gap_ = d.pop("gap", None); a, sr = speak(k, spoken, VOICE, **d)
+        gap_ = d.pop("gap", None); a, sr = speak(k, spoken, d.pop("voice", VOICE), **d)
         marks.append({"text": text, "cap": cap, "start": round(t, 3), "end": round(t + len(a) / sr, 3)}); parts.append(a); t += len(a) / sr
         gap = gap_ if gap_ is not None else (.5 if text.endswith("?") or len(text) < 14 else .38); parts.append(np.zeros(int(gap * sr), np.float32)); t += gap
     parts.append(np.zeros(int((2.6 if i == len(S) - 1 else .5) * sr), np.float32)); audio = np.concatenate(parts)
