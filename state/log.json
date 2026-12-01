@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -42,6 +42,17 @@
    "voice": "bm_fable",
    "title": "",
    "status": "approved style test, not uploaded"
+  },
+  {
+   "date": "2026-12-02",
+   "format": "long",
+   "style": "lightbox",
+   "source": "Folk tale, East Asia (China, Huainanzi)",
+   "story": "The Old Man Who Lost His Horse",
+   "voice": "bm_fable",
+   "title": "How 1 Lost Horse Saved a Young Man's Life",
+   "status": "uploaded private 2026-12-02, sent for review",
+   "youtube_id": "rvMelGG9OBY"
   }
  ]
 }

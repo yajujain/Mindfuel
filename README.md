@@ -6,6 +6,7 @@ Code and instructions that turn one story into one finished YouTube video for th
 - `setup.sh` installs the tools in a fresh workspace.
 - `examples/ukiyoe_lion_rabbit` is the approved Short ("The Lion and the Rabbit", Panchatantra, Ukiyo-e woodblock prints).
 - `examples/lightbox_yaksha` is the approved long video ("Yudhishthira and the Yaksha", Mahabharata, paper-cut lightbox).
+- `examples/lightbox_lost_horse` is a long video with horses, villagers and three lighting moods cross-faded on one stack ("The Old Man Who Lost His Horse", China); its `narrate.py` uses character voices.
 - `examples/lightbox_hanuman_short` is a vertical Short in the lightbox style ("Hanuman and the Mountain", Ramayana); names are spoken from phonemes in its `narrate.py`.
 - `state/log.json` lists what has been made, so stories and voices rotate.
 
