@@ -54,19 +54,24 @@ The owner is non-technical and reads on a phone. He reviews every video; nothing
 8. **Sound**: effects with `earshot make "..." -o file.wav` (read its first line: if it says it makes no such thing or picked something else, synthesize or drop that effect). Score and mix with `score.py` (plucked strings from `$LEMO/core/audio/pluck.py`; voice about 14 dB over the music, music ducked 8 dB under speech). Mux with `loudnorm=I=-14:TP=-1.2`.
 9. **Thumbnail**: long videos get a 1280x720 image (`thumb.mjs` renders a clean frame; add two or three words that do not repeat the title). Shorts: the opening sheet is the cover.
 10. **Check**: frames across the whole film, duration, loudness (about -14 LUFS), captions match the narration. You cannot hear: say so, and name any word that may be mispronounced.
-11. **Deliver for review**: send the video file (and thumbnail) to the owner with a short message: title, description, tags, chapters, what to listen for. Short lines, plain words.
+11. **Upload as a private draft and deliver for review**: follow the Publishing section below, then send the video file (and thumbnail) to the owner with a short message: the private YouTube link, title, description, tags, chapters, what to listen for. Short lines, plain words.
 12. **Record**: append the video to `state/log.json`, flip `next_voice`, commit and push to this repository (`work/` is ignored; add the new project's source files under `examples/` only if they improve on the templates).
 
 ## Publishing
 
-Publishing needs the owner's approval for each video, in the chat, after he has seen it. A scheduled run never uploads on its own.
+The owner agreed on 2026-12-01 that **each run uploads its finished video to the channel as a private draft**, so the copy he reviews is the copy that gets published. Nothing is public until he says so.
 
-When he approves a specific video, upload it through the Zapier connector (YouTube connection, channel MindFuel, id UCuLmMk_VMymFUsafb5QrTUw). This path was tested on 2026-12-01 with a private upload:
+In the run, after the checks pass:
 
-1. Zapier needs the file at a public web address. Commit the approved video (and thumbnail) to the `media` branch of this repository (it is a separate branch with only staged files; never put drafts there) and push.
-2. Check `https://raw.githubusercontent.com/yajujain/mindfuel/media/<file>` returns 200 with the right size.
-3. Run Zapier's YouTube "Upload Video" action with that address as `video`, plus title, description, tags, `made_for_kids: false`, and the privacy status he asked for (private, unlisted or public). Confirm first that Zapier's YouTube connection still reports the MindFuel channel.
-4. Tell him the video's link and its privacy status. Remove the file from the `media` branch afterwards if he wants.
+1. Confirm Zapier's YouTube connection reports the MindFuel channel (id UCuLmMk_VMymFUsafb5QrTUw) with the "Find Channel" action. If it reports anything else, do not upload; tell him.
+2. Zapier needs the file at a public web address. Commit the video to the `media` branch of this repository (a separate branch that holds only staged files), push, and check that `https://raw.githubusercontent.com/yajujain/mindfuel/media/<file>` returns 200 with the right size.
+3. Run Zapier's YouTube "Upload Video" action with that address as `video`, the title, description and tags, `privacy_status: private`, `made_for_kids: false`, `notify_subscribers: false`. For long videos also pass the thumbnail.
+4. Remove the file from the `media` branch again and push, so unpublished videos do not sit at a public address.
+5. Send him the video file, the private YouTube link, and the title and description, and record the YouTube id in `state/log.json`.
+
+**Only private uploads happen without asking.** Making a video public or unlisted needs his yes for that specific video. He can switch it himself in the YouTube app, or tell Claude; Zapier cannot change the visibility of an existing video, so a video he asks Claude to publish is uploaded again as public from the saved source and the private draft is left for him to delete. Remind him to review the "altered or synthetic content" setting, which Zapier cannot set.
+
+If the upload fails (file too large, Zapier's monthly task limit, connection lost), still send him the video file and say plainly that the private draft was not created and why.
 
 ## Credits and licences
 
