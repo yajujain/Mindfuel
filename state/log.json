@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -53,6 +53,17 @@
    "title": "How 1 Lost Horse Saved a Young Man's Life",
    "status": "uploaded private 2026-12-02, sent for review",
    "youtube_id": "rvMelGG9OBY"
+  },
+  {
+   "date": "2026-12-03",
+   "format": "short",
+   "style": "lightbox",
+   "source": "Real life (Dashrath Manjhi, Gehlaur, Bihar, India)",
+   "story": "The Man Who Cut a Mountain",
+   "voice": "af_bella",
+   "title": "He Cut a Mountain by Hand for 22 Years",
+   "status": "uploaded private 2026-12-03, sent for review",
+   "youtube_id": "vQf915vm7ik"
   }
  ]
 }

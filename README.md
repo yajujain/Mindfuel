@@ -8,6 +8,7 @@ Code and instructions that turn one story into one finished YouTube video for th
 - `examples/lightbox_yaksha` is the approved long video ("Yudhishthira and the Yaksha", Mahabharata, paper-cut lightbox).
 - `examples/lightbox_lost_horse` is a long video with horses, villagers and three lighting moods cross-faded on one stack ("The Old Man Who Lost His Horse", China); its `narrate.py` uses character voices.
 - `examples/lightbox_hanuman_short` is a vertical Short in the lightbox style ("Hanuman and the Mountain", Ramayana); names are spoken from phonemes in its `narrate.py`.
+- `examples/lightbox_mountain_man_short` is a real-life Short in the lightbox style ("The Man Who Cut a Mountain", Dashrath Manjhi); one live sheet (the ridge) changes shape over time, three lighting moods cross-fade, and its `narrate.py` combines phoneme names with per-line direction.
 - `state/log.json` lists what has been made, so stories and voices rotate.
 
 Rebuild an example: `sh setup.sh`, then in its folder `python3 narrate.py`, `node render.mjs events`, `node render.mjs video 0 <duration> picture.mp4`, generate the effects listed in `score.py` with `earshot`, `python3 score.py`, and mux with ffmpeg.
