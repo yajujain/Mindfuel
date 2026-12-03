@@ -1,6 +1,6 @@
 # Viral reference: the channels the owner shared, and what works on them
 
-Refreshed 2026-12-04 by `tools/research.py` from public YouTube listings (617 videos), ranked with the youtube-agent-skill's `yt-viral` tool.
+Refreshed 2026-12-04 by `tools/research.py` from public YouTube listings (693 videos), ranked with the youtube-agent-skill's `yt-viral` tool.
 Every automated run reads this file before it picks and titles a story. **Use it for the kind of story and the shape of the hook and title only. Never copy a title, a script, a picture or a character design.**
 
 ## 1. Reference channels
@@ -20,7 +20,9 @@ Every automated run reads this file before it picks and titles a story. **Use it
 | Indian Monk | https://www.youtube.com/@indianmonk | Mythology explained in short long-form videos (3 to 5 minutes), question titles about gods, the epics and what happened after them | 2026-12-04 | shorts | 15 | 8,200 | 68,000 |
 | Indian Monk | https://www.youtube.com/@indianmonk | Mythology explained in short long-form videos (3 to 5 minutes), question titles about gods, the epics and what happened after them | 2026-12-04 | videos | 150 | 91,000 | 4,200,000 |
 | Myth Unpacked | https://www.youtube.com/@mythunpacked | A small new mythology channel: 'untold story' hooks and a goddess series told in parts (shows what a channel of about our size can do) | 2026-12-04 | shorts | 11 | 5,700 | 127,000 |
-| Myth Unpacked | https://www.youtube.com/@mythunpacked | A small new mythology channel: 'untold story' hooks and a goddess series told in parts (shows what a channel of about our size can do) | 2026-12-04 | videos | 4 | 1,496 | 125,000 |
+| Myth Unpacked | https://www.youtube.com/@mythunpacked | A small new mythology channel: 'untold story' hooks and a goddess series told in parts (shows what a channel of about our size can do) | 2026-12-04 | videos | 4 | 1,498 | 125,000 |
+| AnukathasOfficial | https://www.youtube.com/@anukathasofficial | Small mythology storyteller: long videos with question titles do far better than its Shorts (slogan-style Short titles here get few views: a caution) | 2026-12-04 | shorts | 65 | 270 | 1,500 |
+| AnukathasOfficial | https://www.youtube.com/@anukathasofficial | Small mythology storyteller: long videos with question titles do far better than its Shorts (slogan-style Short titles here get few views: a caution) | 2026-12-04 | videos | 11 | 4,300 | 127,000 |
 
 ## 2. Viral videos: how far each beat its own channel
 
@@ -30,7 +32,7 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 |---|---|---|---|---|---|
 | 283.75 | 454,000 | @yugas-stories (videos) | Lord Ram Followed Every Rule, Krishna Broke Them All. WHY? | The Question | https://www.youtube.com/watch?v=V9iEwBdAj2E |
 | 198.75 | 318,000 | @yugas-stories (videos) | Krishna's REAL Vishwaroop - Far More Terrifying Than TV Shows | Unclassified | https://www.youtube.com/watch?v=sccWnzucWhg |
-| 83.56 | 125,000 | @mythunpacked (videos) | Why Ravan Never Used Shiva’s Sword Against Ram / Chandrahas Explained | The Question | https://www.youtube.com/watch?v=CtpycvDWJBY |
+| 83.44 | 125,000 | @mythunpacked (videos) | Why Ravan Never Used Shiva’s Sword Against Ram / Chandrahas Explained | The Question | https://www.youtube.com/watch?v=CtpycvDWJBY |
 | 81.25 | 130,000 | @yugas-stories (videos) | Why Shiva Destroys What Vishnu Protects | The Question | https://www.youtube.com/watch?v=iEXh0uC8FhA |
 | 70.59 | 953,000 | @theknowledgestream (videos) | Garuda: The Bird Who Challenged the Gods | Unclassified | https://www.youtube.com/watch?v=nokQ0NQ5rD0 |
 | 48.15 | 626,000 | @MotaToons07 (shorts) | He Starved for 48 Days… Then Gave Away His Food! 😳 | I Tried It | https://www.youtube.com/shorts/-nCa_JG4bHI |
@@ -38,6 +40,7 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 45.05 | 4,100,000 | @indianmonk (videos) | How The Universe Was Created According To Hinduism? | The Question | https://www.youtube.com/watch?v=ILY3Q5AxPbc |
 | 35.38 | 460,000 | @MotaToons07 (shorts) | The Sage Who Ran to Every God… But None Could Save Him! | Unclassified | https://www.youtube.com/shorts/Kr8-H9Q7GDQ |
 | 29.67 | 2,700,000 | @indianmonk (videos) | Why Lord Shiva Worshipped In The Form Of Lingam? | The Question | https://www.youtube.com/watch?v=rJsB9a8HxcM |
+| 29.53 | 127,000 | @anukathasofficial (videos) | Why Did Hanuman Break 4 Divine Egos in One Day? / Krishna Leela | The Question | https://www.youtube.com/watch?v=4J1xeNmFZDI |
 | 28.57 | 2,600,000 | @indianmonk (videos) | Why Lord Shiva Defeated Lord Narasimha? | The Question | https://www.youtube.com/watch?v=9x2gvhGPGXA |
 | 25.96 | 4,400,000 | @iip (shorts) | The Mahabharata Begins With a Dog. It Ends With One Too. | Unclassified | https://www.youtube.com/shorts/JB8OOUeZ3ps |
 | 25.33 | 342,000 | @theknowledgestream (videos) | Why Is Ashwatthama Still Alive After Thousands of Years? | The Question | https://www.youtube.com/watch?v=-5Y3zS6otdE |
@@ -62,7 +65,7 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 11.77 | 153,000 | @MotaToons07 (shorts) | Jatayu’s Forgotten Brother Who Helped Hanuman Find Sita! | Unclassified | https://www.youtube.com/shorts/4IAVsNmJ1yc |
 | 11.68 | 403,000 | @spiritualstoriees (shorts) | Why Did a Promise Almost Kill This Cobra? 🐍 | The Question | https://www.youtube.com/shorts/qrz1EoWahn8 |
 | 11.62 | 151,000 | @MotaToons07 (shorts) | The Sage Who Cursed the God of Death! | Unclassified | https://www.youtube.com/shorts/wU43k5fBono |
-| 11.42 | 394,000 | @spiritualstoriees (shorts) | A Killer With 999 Fingers Chased Buddha… Buddha Kept Walking | Unclassified | https://www.youtube.com/shorts/inMnBGvxihc |
+| 11.45 | 395,000 | @spiritualstoriees (shorts) | A Killer With 999 Fingers Chased Buddha… Buddha Kept Walking | Unclassified | https://www.youtube.com/shorts/inMnBGvxihc |
 | 11.4 | 171,000 | @yugas-stories (shorts) | He kicked Vishnu in Chest👀 | Unclassified | https://www.youtube.com/shorts/7eR8pW2voQw |
 | 11.33 | 170,000 | @yugas-stories (shorts) | Who made God’s Weapons? | The Question | https://www.youtube.com/shorts/QHFu0Hk9AYA |
 | 11.21 | 1,900,000 | @iip (shorts) | Indra Waited 101 Years To Know The Self | Unclassified | https://www.youtube.com/shorts/MS_koTFXgRU |
@@ -77,7 +80,6 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 8.75 | 14,000 | @yugas-stories (videos) | Madhu and Kaitabh: The Two Demons Who Challenged Lord Vishnu | Unclassified | https://www.youtube.com/watch?v=N9FS2NpiFJk |
 | 8.54 | 111,000 | @MotaToons07 (shorts) | The Demon Even Lord Vishnu Couldn’t Kill! / Rahu & Ketu | Unclassified | https://www.youtube.com/shorts/QTXIM5s7ccE |
 | 8.54 | 111,000 | @MotaToons07 (shorts) | The Archer Who Was Too Good for Arjuna! 😳 | Unclassified | https://www.youtube.com/shorts/eO58X5lGBm4 |
-| 8.47 | 127,000 | @yugas-stories (shorts) | Shukaracharya - Guru of Rakshas | Unclassified | https://www.youtube.com/shorts/sbxpvMaE6fg |
 
 ## 3. Best videos of each channel by views
 
@@ -89,10 +91,10 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 624,000 | 18.09 | Why the Buddha Refused to Forgive Him 🪔 |
 | 610,000 | 17.68 | He Spent 14 Years Learning to Walk on Water. His Brother Did It in 1 Minute 🌊 |
 | 403,000 | 11.68 | Why Did a Promise Almost Kill This Cobra? 🐍 |
-| 394,000 | 11.42 | A Killer With 999 Fingers Chased Buddha… Buddha Kept Walking |
+| 395,000 | 11.45 | A Killer With 999 Fingers Chased Buddha… Buddha Kept Walking |
 | 341,000 | 9.88 | He Threw His Own Son Into a Fire. The Boy Smiled 🔥 |
 | 286,000 | 8.29 | Why Is He Smiling Between Two Tigers? 🐯 |
-| 240,000 | 6.96 | She Begged the Buddha for Her Baby |
+| 242,000 | 7.01 | She Begged the Buddha for Her Baby |
 | 218,000 | 6.32 | The Monkeys Laughed at This Squirrel… Then Ram Spoke 🌊 |
 | 185,000 | 5.36 | What Was He Smuggling for 10 Years? 🌾 |
 
@@ -195,7 +197,7 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 485,000 | 2.32 | The Untold Valmiki's Ramayan |
 | 465,000 | 2.22 | When Indra Almost DEFEATED Ravan |
 | 437,000 | 2.09 | Kumbhkaran Wounded Hanuman ji. Then This Happened |
-| 434,000 | 2.08 | What the Puranas Say About Kalki's Last Battle |
+| 435,000 | 2.08 | What the Puranas Say About Kalki's Last Battle |
 
 ### Yugas - shorts
 
@@ -276,10 +278,40 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 
 | Views | x usual | Title |
 |---|---|---|
-| 125,000 | 83.56 | Why Ravan Never Used Shiva’s Sword Against Ram / Chandrahas Explained |
+| 125,000 | 83.44 | Why Ravan Never Used Shiva’s Sword Against Ram / Chandrahas Explained |
 | 2,200 | 1.47 | Why Did Shiva Run From His Own Wife? / Dasha Mahavidya Explained |
-| 792 | 0.53 | Meghnad: The Only Warrior More Dangerous Than Ravan / The Untold Story of Indrajit |
-| 579 | 0.39 | Why Karna Never Used Indra's Most Deadliest Weapon Vasavi Shakti on Arjun? / Mahabharata |
+| 796 | 0.53 | Meghnad: The Only Warrior More Dangerous Than Ravan / The Untold Story of Indrajit |
+| 583 | 0.39 | Why Karna Never Used Indra's Most Deadliest Weapon Vasavi Shakti on Arjun? / Mahabharata |
+
+### AnukathasOfficial - shorts
+
+| Views | x usual | Title |
+|---|---|---|
+| 1,500 | 5.56 | RUDRA AVATAR 🙏 / Jai Bajrang Bali 🚩 #shorts |
+| 1,500 | 5.56 | RAM Called Him.. What Did HANUMAN do |
+| 1,300 | 4.81 | HANUMANJI 🕉️  vs. RAKSHASAS 👿 |
+| 1,200 | 4.44 | Lakshman Rekha Never Existed #shorts #valmikiramayana |
+| 1,200 | 4.44 | One Hanuman vs Ravan’s Entire Demon Army 🔥 |
+| 1,200 | 4.44 | Bajrang Bali Was Born 🙏Rama’s Victory Was Confirmed. 🚩 |
+| 1,200 | 4.44 | राम को किसने बचाया?! 😱 / WHO SAVED RAMA FROM INDRAJEET👀?! |
+| 1,100 | 4.07 | RAVAN WAS DEFEATED 5 TIMES?! 😱Part 1 / SHIV TANDAV STOTRAM ORIGIN 🔱 #shorts |
+| 1,100 | 4.07 | लंका कांप उठी? 🚩 / LANKA TREMBLED? |
+| 1,000 | 3.7 | What Happened When Surasa Swallowed Hanuman? Nobody Tells You This Hanuman Story / Ramayan  🚩 |
+
+### AnukathasOfficial - videos
+
+| Views | x usual | Title |
+|---|---|---|
+| 127,000 | 29.53 | Why Did Hanuman Break 4 Divine Egos in One Day? / Krishna Leela |
+| 33,000 | 7.67 | Only Rama and Shiva Have This Power / Beyond Brahmastra |
+| 32,000 | 7.44 | Are the 7 Immortals Still Among Us? KALKI'S Secret Army |
+| 17,000 | 3.95 | Untold Balarama Story / Why Did Lakshmana Choose Death and Did Vyasa Know? |
+| 7,500 | 1.74 | Even Shiva Couldn't Destroy These 3 Demons Alone / Tripurasura |
+| 4,300 | 1.0 | 10 Most Powerful Astras In Hinduism / Why Brahmastra Is Not Number One |
+| 2,100 | 0.49 | Why Did Parashurama Ignore Ravana but Challenge Rama? |
+| 1,400 | 0.33 | Why Do Humans Fear Death? / 14 Lokas of Hindu Dharma Reveals the Secret |
+| 1,300 | 0.3 | Why Vishnu's Own Gatekeepers Chose to be Born as His Worst Enemies / Jaya and Vijaya |
+| 907 | 0.21 | Why Did Krishna Scold Arjuna? Bhagavad Gita in 10 Minutes |
 
 ## 4. Hook formulas among the viral videos
 
@@ -287,8 +319,8 @@ Counted by the skill from the titles in section 2 ("Unclassified" means the titl
 
 | Formula | Videos |
 |---|---|
-| Unclassified | 23 |
-| The Question | 21 |
+| The Question | 22 |
+| Unclassified | 22 |
 | The Clock | 2 |
 | The List | 2 |
 | I Tried It | 1 |
