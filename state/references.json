@@ -1,8 +1,32 @@
 {
- "note": "Reference channels the owner pointed to. Read for the kind of story and the shape of titles only.",
+ "note": "Reference channels the owner shared. Add a new one with: python3 tools/research.py --add HANDLE \"why\". Read for the kind of story and the shape of hooks and titles only.",
  "channels": [
-  {"handle": "MotaToons07", "why": "Indian mythology Shorts in bright 2D animation", "tabs": ["shorts"]},
-  {"handle": "spiritualstoriees", "why": "Zen, Sufi, Taoist, Buddhist and village teaching stories as Shorts", "tabs": ["shorts"]},
-  {"handle": "iip", "why": "India in Pixels: explainers on Indian languages, history and culture (topic ideas)", "tabs": ["videos", "shorts"]}
+  {
+   "handle": "spiritualstoriees",
+   "why": "Zen, Sufi, Taoist, Buddhist and village teaching stories as Shorts",
+   "tabs": [
+    "shorts",
+    "videos"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "handle": "MotaToons07",
+   "why": "Indian mythology Shorts in bright 2D animation",
+   "tabs": [
+    "shorts",
+    "videos"
+   ],
+   "added": "2026-12-03"
+  },
+  {
+   "handle": "iip",
+   "why": "India in Pixels: explainers on Indian languages, history and culture (topic ideas)",
+   "tabs": [
+    "shorts",
+    "videos"
+   ],
+   "added": "2026-12-03"
+  }
  ]
 }
