@@ -1,5 +1,5 @@
 {
- "at": 1796325726.6766026,
+ "at": 1796325791.789091,
  "date": "2026-12-04",
  "channels": [
   {
@@ -109,9 +109,27 @@
    "n": 150,
    "median": 91000,
    "best": 4200000
+  },
+  {
+   "label": "@mythunpacked (shorts)",
+   "handle": "mythunpacked",
+   "name": "Myth Unpacked",
+   "tab": "shorts",
+   "n": 11,
+   "median": 5700,
+   "best": 127000
+  },
+  {
+   "label": "@mythunpacked (videos)",
+   "handle": "mythunpacked",
+   "name": "Myth Unpacked",
+   "tab": "videos",
+   "n": 4,
+   "median": 1496,
+   "best": 125000
   }
  ],
- "videos": 602,
+ "videos": 617,
  "top": [
   {
    "channel": "@yugas-stories (videos)",
@@ -130,6 +148,15 @@
    "multiple": 198.75,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=sccWnzucWhg"
+  },
+  {
+   "channel": "@mythunpacked (videos)",
+   "title": "Why Ravan Never Used Shiva\u2019s Sword Against Ram | Chandrahas Explained",
+   "views": 125000,
+   "median": 1496,
+   "multiple": 83.56,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=CtpycvDWJBY"
   },
   {
    "channel": "@yugas-stories (videos)",
@@ -256,6 +283,15 @@
    "multiple": 23.08,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=WKa11G1Jpfs"
+  },
+  {
+   "channel": "@mythunpacked (shorts)",
+   "title": "Even Shiva Couldn't Escape Her\u2026 The Untold Story of the 10 Mahavidyas (Part-01)",
+   "views": 127000,
+   "median": 5700,
+   "multiple": 22.28,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/HPihGH7HGUs"
   },
   {
    "channel": "@yugas-stories (videos)",
@@ -544,29 +580,11 @@
    "multiple": 8.47,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/sbxpvMaE6fg"
-  },
-  {
-   "channel": "@yugas-stories (shorts)",
-   "title": "What happens after death?",
-   "views": 125000,
-   "median": 15000,
-   "multiple": 8.33,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/2BY0kyFWomk"
-  },
-  {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "Why Is He Smiling Between Two Tigers? \ud83d\udc2f",
-   "views": 286000,
-   "median": 34500,
-   "multiple": 8.29,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/DL-r0soM3MI"
   }
  ],
  "formulas": {
-  "The Question": 22,
-  "Unclassified": 22,
+  "The Question": 21,
+  "Unclassified": 23,
   "I Tried It": 1,
   "The Clock": 2,
   "The List": 2,

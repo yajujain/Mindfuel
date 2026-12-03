@@ -1,6 +1,6 @@
 # Viral reference: the channels the owner shared, and what works on them
 
-Refreshed 2026-12-04 by `tools/research.py` from public YouTube listings (602 videos), ranked with the youtube-agent-skill's `yt-viral` tool.
+Refreshed 2026-12-04 by `tools/research.py` from public YouTube listings (617 videos), ranked with the youtube-agent-skill's `yt-viral` tool.
 Every automated run reads this file before it picks and titles a story. **Use it for the kind of story and the shape of the hook and title only. Never copy a title, a script, a picture or a character design.**
 
 ## 1. Reference channels
@@ -19,6 +19,8 @@ Every automated run reads this file before it picks and titles a story. **Use it
 | Yugas | https://www.youtube.com/@yugas-stories | Animated Hindu mythology: untold stories of gods as Shorts, and 9 to 10 minute videos comparing two figures or TV versions with scripture | 2026-12-04 | videos | 29 | 1,600 | 454,000 |
 | Indian Monk | https://www.youtube.com/@indianmonk | Mythology explained in short long-form videos (3 to 5 minutes), question titles about gods, the epics and what happened after them | 2026-12-04 | shorts | 15 | 8,200 | 68,000 |
 | Indian Monk | https://www.youtube.com/@indianmonk | Mythology explained in short long-form videos (3 to 5 minutes), question titles about gods, the epics and what happened after them | 2026-12-04 | videos | 150 | 91,000 | 4,200,000 |
+| Myth Unpacked | https://www.youtube.com/@mythunpacked | A small new mythology channel: 'untold story' hooks and a goddess series told in parts (shows what a channel of about our size can do) | 2026-12-04 | shorts | 11 | 5,700 | 127,000 |
+| Myth Unpacked | https://www.youtube.com/@mythunpacked | A small new mythology channel: 'untold story' hooks and a goddess series told in parts (shows what a channel of about our size can do) | 2026-12-04 | videos | 4 | 1,496 | 125,000 |
 
 ## 2. Viral videos: how far each beat its own channel
 
@@ -28,6 +30,7 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 |---|---|---|---|---|---|
 | 283.75 | 454,000 | @yugas-stories (videos) | Lord Ram Followed Every Rule, Krishna Broke Them All. WHY? | The Question | https://www.youtube.com/watch?v=V9iEwBdAj2E |
 | 198.75 | 318,000 | @yugas-stories (videos) | Krishna's REAL Vishwaroop - Far More Terrifying Than TV Shows | Unclassified | https://www.youtube.com/watch?v=sccWnzucWhg |
+| 83.56 | 125,000 | @mythunpacked (videos) | Why Ravan Never Used Shiva’s Sword Against Ram / Chandrahas Explained | The Question | https://www.youtube.com/watch?v=CtpycvDWJBY |
 | 81.25 | 130,000 | @yugas-stories (videos) | Why Shiva Destroys What Vishnu Protects | The Question | https://www.youtube.com/watch?v=iEXh0uC8FhA |
 | 70.59 | 953,000 | @theknowledgestream (videos) | Garuda: The Bird Who Challenged the Gods | Unclassified | https://www.youtube.com/watch?v=nokQ0NQ5rD0 |
 | 48.15 | 626,000 | @MotaToons07 (shorts) | He Starved for 48 Days… Then Gave Away His Food! 😳 | I Tried It | https://www.youtube.com/shorts/-nCa_JG4bHI |
@@ -42,6 +45,7 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 23.47 | 352,000 | @yugas-stories (shorts) | Why is Brahma-hatya the Greatest Sin | The Question | https://www.youtube.com/shorts/b1eHXYciwu8 |
 | 23.12 | 37,000 | @yugas-stories (videos) | All 10 Avatars of Lord Vishnu in 10 minutes l Dashavatara | The Clock | https://www.youtube.com/watch?v=sJQHbd_UgaU |
 | 23.08 | 2,100,000 | @indianmonk (videos) | Who Is Kalki Avatar?  The Apocalyptic Horse Rider | Unclassified | https://www.youtube.com/watch?v=WKa11G1Jpfs |
+| 22.28 | 127,000 | @mythunpacked (shorts) | Even Shiva Couldn't Escape Her… The Untold Story of the 10 Mahavidyas (Part-01) | Unclassified | https://www.youtube.com/shorts/HPihGH7HGUs |
 | 20.0 | 32,000 | @yugas-stories (videos) | TV Hanuman vs REAL Hanuman: What Does Hindu Scripture Actually Say? | The Question | https://www.youtube.com/watch?v=XTERsfyLKTQ |
 | 18.09 | 624,000 | @spiritualstoriees (shorts) | Why the Buddha Refused to Forgive Him 🪔 | The Question | https://www.youtube.com/shorts/wygxbDkvwOA |
 | 17.68 | 610,000 | @spiritualstoriees (shorts) | He Spent 14 Years Learning to Walk on Water. His Brother Did It in 1 Minute 🌊 | Unclassified | https://www.youtube.com/shorts/eMG_WKfq06M |
@@ -74,8 +78,6 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 8.54 | 111,000 | @MotaToons07 (shorts) | The Demon Even Lord Vishnu Couldn’t Kill! / Rahu & Ketu | Unclassified | https://www.youtube.com/shorts/QTXIM5s7ccE |
 | 8.54 | 111,000 | @MotaToons07 (shorts) | The Archer Who Was Too Good for Arjuna! 😳 | Unclassified | https://www.youtube.com/shorts/eO58X5lGBm4 |
 | 8.47 | 127,000 | @yugas-stories (shorts) | Shukaracharya - Guru of Rakshas | Unclassified | https://www.youtube.com/shorts/sbxpvMaE6fg |
-| 8.33 | 125,000 | @yugas-stories (shorts) | What happens after death? | The Question | https://www.youtube.com/shorts/2BY0kyFWomk |
-| 8.29 | 286,000 | @spiritualstoriees (shorts) | Why Is He Smiling Between Two Tigers? 🐯 | The Question | https://www.youtube.com/shorts/DL-r0soM3MI |
 
 ## 3. Best videos of each channel by views
 
@@ -255,14 +257,38 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 1,200,000 | 13.19 | Proof of Multiverse In Ramayana - Explained |
 | 1,200,000 | 13.19 | Who Are The 7 Immortals As Per Hindu Scriptures |
 
+### Myth Unpacked - shorts
+
+| Views | x usual | Title |
+|---|---|---|
+| 127,000 | 22.28 | Even Shiva Couldn't Escape Her… The Untold Story of the 10 Mahavidyas (Part-01) |
+| 30,000 | 5.26 | He didn't run away that night. He finally saw her... The Untold Story of the 10 Mahavidyas (Part-02) |
+| 19,000 | 3.33 | The Goddess Even Brahma, Vishnu & Shiva Bow To / Shodashi / Ep 3 |
+| 8,100 | 1.42 | Who Saved Shiva After He Drank the Poison? / Tara — The Second Mahavidya / Dashamahavidya Ep 2 |
+| 7,200 | 1.26 | Kali: The Goddess Who Devours Time ⚔️ / Dashamahavidya Ep 1 |
+| 5,700 | 1.0 | Why Did Parvati Burn Lanka? The Untold Story Behind Hanuman's Fire 🔥 |
+| 5,100 | 0.89 | Ravana or Ram: Who Really Wronged Sita? / The Untold Story of Uttara Kanda |
+| 4,900 | 0.86 | Ravana had a divine weapon. So why didn't he use it against Lord Rama? ⚔️ |
+| 3,700 | 0.65 | The Goddess Above Brahma, Vishnu & Shiva / Bhairavi / Dasha Mahavidya / EP 4 |
+| 1,700 | 0.3 | Who was more powerful Vanara? |
+
+### Myth Unpacked - videos
+
+| Views | x usual | Title |
+|---|---|---|
+| 125,000 | 83.56 | Why Ravan Never Used Shiva’s Sword Against Ram / Chandrahas Explained |
+| 2,200 | 1.47 | Why Did Shiva Run From His Own Wife? / Dasha Mahavidya Explained |
+| 792 | 0.53 | Meghnad: The Only Warrior More Dangerous Than Ravan / The Untold Story of Indrajit |
+| 579 | 0.39 | Why Karna Never Used Indra's Most Deadliest Weapon Vasavi Shakti on Arjun? / Mahabharata |
+
 ## 4. Hook formulas among the viral videos
 
 Counted by the skill from the titles in section 2 ("Unclassified" means the title fits none of its 21 formulas).
 
 | Formula | Videos |
 |---|---|
-| The Question | 22 |
-| Unclassified | 22 |
+| Unclassified | 23 |
+| The Question | 21 |
 | The Clock | 2 |
 | The List | 2 |
 | I Tried It | 1 |
