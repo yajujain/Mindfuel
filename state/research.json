@@ -1,5 +1,5 @@
 {
- "at": 1796325581.6529965,
+ "at": 1796325726.6766026,
  "date": "2026-12-04",
  "channels": [
   {
@@ -91,9 +91,27 @@
    "n": 29,
    "median": 1600,
    "best": 454000
+  },
+  {
+   "label": "@indianmonk (shorts)",
+   "handle": "indianmonk",
+   "name": "Indian Monk",
+   "tab": "shorts",
+   "n": 15,
+   "median": 8200,
+   "best": 68000
+  },
+  {
+   "label": "@indianmonk (videos)",
+   "handle": "indianmonk",
+   "name": "Indian Monk",
+   "tab": "videos",
+   "n": 150,
+   "median": 91000,
+   "best": 4200000
   }
  ],
- "videos": 437,
+ "videos": 602,
  "top": [
   {
    "channel": "@yugas-stories (videos)",
@@ -141,6 +159,24 @@
    "url": "https://www.youtube.com/shorts/-nCa_JG4bHI"
   },
   {
+   "channel": "@indianmonk (videos)",
+   "title": "What Exactly Happened After Mahabharat?",
+   "views": 4200000,
+   "median": 91000,
+   "multiple": 46.15,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=d9Kaw832Imo"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "How The Universe Was Created According To Hinduism?",
+   "views": 4100000,
+   "median": 91000,
+   "multiple": 45.05,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=ILY3Q5AxPbc"
+  },
+  {
    "channel": "@MotaToons07 (shorts)",
    "title": "The Sage Who Ran to Every God\u2026 But None Could Save Him!",
    "views": 460000,
@@ -148,6 +184,24 @@
    "multiple": 35.38,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/Kr8-H9Q7GDQ"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "Why Lord Shiva Worshipped In The Form Of Lingam?",
+   "views": 2700000,
+   "median": 91000,
+   "multiple": 29.67,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=rJsB9a8HxcM"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "Why Lord Shiva Defeated Lord Narasimha?",
+   "views": 2600000,
+   "median": 91000,
+   "multiple": 28.57,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=9x2gvhGPGXA"
   },
   {
    "channel": "@iip (shorts)",
@@ -195,6 +249,15 @@
    "url": "https://www.youtube.com/watch?v=sJQHbd_UgaU"
   },
   {
+   "channel": "@indianmonk (videos)",
+   "title": "Who Is Kalki Avatar?  The Apocalyptic Horse Rider",
+   "views": 2100000,
+   "median": 91000,
+   "multiple": 23.08,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=WKa11G1Jpfs"
+  },
+  {
    "channel": "@yugas-stories (videos)",
    "title": "TV Hanuman vs REAL Hanuman: What Does Hindu Scripture Actually Say?",
    "views": 32000,
@@ -222,6 +285,15 @@
    "url": "https://www.youtube.com/shorts/eMG_WKfq06M"
   },
   {
+   "channel": "@indianmonk (videos)",
+   "title": "Why Mount Kailash Is Unclimbed? Lord Shiva's Mount Kailash Mystery",
+   "views": 1600000,
+   "median": 91000,
+   "multiple": 17.58,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=0DLWW-_VN9Y"
+  },
+  {
    "channel": "@MotaToons07 (shorts)",
    "title": "The Sage Who Drank the Entire Ocean!",
    "views": 222000,
@@ -229,6 +301,24 @@
    "multiple": 17.08,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/dJS1RQ33AFM"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "15 Most Accurate Predictions Of Kali Yuga By Lord Krishna",
+   "views": 1400000,
+   "median": 91000,
+   "multiple": 15.38,
+   "formula": "The List",
+   "url": "https://www.youtube.com/watch?v=F8xaxW5JRRI"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "What We Can Learn From Ravana?",
+   "views": 1400000,
+   "median": 91000,
+   "multiple": 15.38,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=PgUMw636Hsc"
   },
   {
    "channel": "@theknowledgestream (videos)",
@@ -247,6 +337,24 @@
    "multiple": 14.2,
    "formula": "The Question",
    "url": "https://www.youtube.com/shorts/riRRFgN1o5E"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "Proof of Multiverse In Ramayana - Explained",
+   "views": 1200000,
+   "median": 91000,
+   "multiple": 13.19,
+   "formula": "The Receipt",
+   "url": "https://www.youtube.com/watch?v=TmDjhVYpTqs"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "Who Are The 7 Immortals As Per Hindu Scriptures",
+   "views": 1200000,
+   "median": 91000,
+   "multiple": 13.19,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=T9o5LSSotxY"
   },
   {
    "channel": "@yugas-stories (videos)",
@@ -330,6 +438,33 @@
    "url": "https://www.youtube.com/shorts/MS_koTFXgRU"
   },
   {
+   "channel": "@indianmonk (videos)",
+   "title": "Lord Hanuman Witnesses the Multiverse of the Ramayana",
+   "views": 1000000,
+   "median": 91000,
+   "multiple": 10.99,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=WW99lvWVE4Y"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "The Mighty Warrior Who Could End the Mahabharata War In 60 Seconds - Barbarika",
+   "views": 1000000,
+   "median": 91000,
+   "multiple": 10.99,
+   "formula": "The Clock",
+   "url": "https://www.youtube.com/watch?v=dcPAVQ-2XNo"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "When Lord Krishna Explained Multiverse To Lord Brahma",
+   "views": 1000000,
+   "median": 91000,
+   "multiple": 10.99,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=Gcmzxeag7M8"
+  },
+  {
    "channel": "@MotaToons07 (shorts)",
    "title": "The Sage Whose Bones Became Indra\u2019s Mightiest Weapon!",
    "views": 137000,
@@ -355,6 +490,15 @@
    "multiple": 9.88,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/JuekUgVMqZE"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "Dashavatar & Darwin's Theory Of Evolution",
+   "views": 851000,
+   "median": 91000,
+   "multiple": 9.35,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=uyhM1cXJjRQ"
   },
   {
    "channel": "@yugas-stories (shorts)",
@@ -418,139 +562,14 @@
    "multiple": 8.29,
    "formula": "The Question",
    "url": "https://www.youtube.com/shorts/DL-r0soM3MI"
-  },
-  {
-   "channel": "@MotaToons07 (shorts)",
-   "title": "Why Did Lord Krishna Kill Ekalavya?",
-   "views": 105000,
-   "median": 13000,
-   "multiple": 8.08,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/mllgikDOA2I"
-  },
-  {
-   "channel": "@MotaToons07 (videos)",
-   "title": "Why Lord Shiva Turned a King Into a Woman | Story of Ila",
-   "views": 7000,
-   "median": 912,
-   "multiple": 7.67,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=7Y4NroQT9uY"
-  },
-  {
-   "channel": "@yugas-stories (shorts)",
-   "title": "What is Shiva half woman?",
-   "views": 115000,
-   "median": 15000,
-   "multiple": 7.67,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/UGmBFlB5eYg"
-  },
-  {
-   "channel": "@faithvsfact-en (videos)",
-   "title": "Why Didn't Parshuram Kill Ravan?",
-   "views": 1600000,
-   "median": 209000,
-   "multiple": 7.66,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=7GQ7L2ISORQ"
-  },
-  {
-   "channel": "@faithvsfact-en (shorts)",
-   "title": "Ravan Lost to Indra in the Battle",
-   "views": 1400000,
-   "median": 189000,
-   "multiple": 7.41,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/vnnZhIHyM0g"
-  },
-  {
-   "channel": "@faithvsfact-en (shorts)",
-   "title": "How tall was Kumbhakaran?",
-   "views": 1400000,
-   "median": 189000,
-   "multiple": 7.41,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/UWjpa9rpkwk"
-  },
-  {
-   "channel": "@faithvsfact-en (videos)",
-   "title": "The Original Ramayana Is TOO Brutal to Adapt",
-   "views": 1500000,
-   "median": 209000,
-   "multiple": 7.18,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=5nGDdsKeQZ8"
-  },
-  {
-   "channel": "@MotaToons07 (shorts)",
-   "title": "Why Did Lord Krishna Fight Rama\u2019s Greatest Allies?",
-   "views": 93000,
-   "median": 13000,
-   "multiple": 7.15,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/4XURVMF0AEE"
-  },
-  {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "She Begged the Buddha for Her Baby",
-   "views": 237000,
-   "median": 34500,
-   "multiple": 6.87,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/6ln-Jheqzks"
-  },
-  {
-   "channel": "@yugas-stories (shorts)",
-   "title": "Apsara and The Sage",
-   "views": 99000,
-   "median": 15000,
-   "multiple": 6.6,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/PhAnJMnFRng"
-  },
-  {
-   "channel": "@yugas-stories (shorts)",
-   "title": "Why Mahadev blesses Demons?",
-   "views": 98000,
-   "median": 15000,
-   "multiple": 6.53,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/BkJzpwDt65w"
-  },
-  {
-   "channel": "@theknowledgestream (videos)",
-   "title": "Why the Gods Needed Their Greatest Enemies?",
-   "views": 88000,
-   "median": 13500,
-   "multiple": 6.52,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=3ERq3n2dxhU"
-  },
-  {
-   "channel": "@MotaToons07 (shorts)",
-   "title": "The King Who Tried to Destroy Every Serpent in the World!",
-   "views": 84000,
-   "median": 13000,
-   "multiple": 6.46,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/_pD8JmInxZ4"
-  },
-  {
-   "channel": "@faithvsfact-en (shorts)",
-   "title": "Ravan was not evil\ud83d\udd31",
-   "views": 1200000,
-   "median": 189000,
-   "multiple": 6.35,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/hZmPLnhu3Wo"
   }
  ],
  "formulas": {
-  "The Question": 23,
-  "Unclassified": 24,
+  "The Question": 22,
+  "Unclassified": 22,
   "I Tried It": 1,
-  "The Clock": 1,
-  "The List": 1
+  "The Clock": 2,
+  "The List": 2,
+  "The Receipt": 1
  }
 }

@@ -1,6 +1,6 @@
 # Viral reference: the channels the owner shared, and what works on them
 
-Refreshed 2026-12-04 by `tools/research.py` from public YouTube listings (437 videos), ranked with the youtube-agent-skill's `yt-viral` tool.
+Refreshed 2026-12-04 by `tools/research.py` from public YouTube listings (602 videos), ranked with the youtube-agent-skill's `yt-viral` tool.
 Every automated run reads this file before it picks and titles a story. **Use it for the kind of story and the shape of the hook and title only. Never copy a title, a script, a picture or a character design.**
 
 ## 1. Reference channels
@@ -17,6 +17,8 @@ Every automated run reads this file before it picks and titles a story. **Use it
 | FaithvsFact | https://www.youtube.com/@faithvsfact-en | Ramayana and Mahabharata facts from the original texts: little-known episodes, 'what the text actually says', question titles (Shorts and long videos) | 2026-12-04 | videos | 39 | 209,000 | 1,600,000 |
 | Yugas | https://www.youtube.com/@yugas-stories | Animated Hindu mythology: untold stories of gods as Shorts, and 9 to 10 minute videos comparing two figures or TV versions with scripture | 2026-12-04 | shorts | 81 | 15,000 | 352,000 |
 | Yugas | https://www.youtube.com/@yugas-stories | Animated Hindu mythology: untold stories of gods as Shorts, and 9 to 10 minute videos comparing two figures or TV versions with scripture | 2026-12-04 | videos | 29 | 1,600 | 454,000 |
+| Indian Monk | https://www.youtube.com/@indianmonk | Mythology explained in short long-form videos (3 to 5 minutes), question titles about gods, the epics and what happened after them | 2026-12-04 | shorts | 15 | 8,200 | 68,000 |
+| Indian Monk | https://www.youtube.com/@indianmonk | Mythology explained in short long-form videos (3 to 5 minutes), question titles about gods, the epics and what happened after them | 2026-12-04 | videos | 150 | 91,000 | 4,200,000 |
 
 ## 2. Viral videos: how far each beat its own channel
 
@@ -29,18 +31,28 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 81.25 | 130,000 | @yugas-stories (videos) | Why Shiva Destroys What Vishnu Protects | The Question | https://www.youtube.com/watch?v=iEXh0uC8FhA |
 | 70.59 | 953,000 | @theknowledgestream (videos) | Garuda: The Bird Who Challenged the Gods | Unclassified | https://www.youtube.com/watch?v=nokQ0NQ5rD0 |
 | 48.15 | 626,000 | @MotaToons07 (shorts) | He Starved for 48 Days… Then Gave Away His Food! 😳 | I Tried It | https://www.youtube.com/shorts/-nCa_JG4bHI |
+| 46.15 | 4,200,000 | @indianmonk (videos) | What Exactly Happened After Mahabharat? | The Question | https://www.youtube.com/watch?v=d9Kaw832Imo |
+| 45.05 | 4,100,000 | @indianmonk (videos) | How The Universe Was Created According To Hinduism? | The Question | https://www.youtube.com/watch?v=ILY3Q5AxPbc |
 | 35.38 | 460,000 | @MotaToons07 (shorts) | The Sage Who Ran to Every God… But None Could Save Him! | Unclassified | https://www.youtube.com/shorts/Kr8-H9Q7GDQ |
+| 29.67 | 2,700,000 | @indianmonk (videos) | Why Lord Shiva Worshipped In The Form Of Lingam? | The Question | https://www.youtube.com/watch?v=rJsB9a8HxcM |
+| 28.57 | 2,600,000 | @indianmonk (videos) | Why Lord Shiva Defeated Lord Narasimha? | The Question | https://www.youtube.com/watch?v=9x2gvhGPGXA |
 | 25.96 | 4,400,000 | @iip (shorts) | The Mahabharata Begins With a Dog. It Ends With One Too. | Unclassified | https://www.youtube.com/shorts/JB8OOUeZ3ps |
 | 25.33 | 342,000 | @theknowledgestream (videos) | Why Is Ashwatthama Still Alive After Thousands of Years? | The Question | https://www.youtube.com/watch?v=-5Y3zS6otdE |
 | 23.68 | 817,000 | @spiritualstoriees (shorts) | How Did One Dirty Cloth Change the Slowest Monk? 🧘 | The Question | https://www.youtube.com/shorts/Zx5N8iVWCl4 |
 | 23.47 | 352,000 | @yugas-stories (shorts) | Why is Brahma-hatya the Greatest Sin | The Question | https://www.youtube.com/shorts/b1eHXYciwu8 |
 | 23.12 | 37,000 | @yugas-stories (videos) | All 10 Avatars of Lord Vishnu in 10 minutes l Dashavatara | The Clock | https://www.youtube.com/watch?v=sJQHbd_UgaU |
+| 23.08 | 2,100,000 | @indianmonk (videos) | Who Is Kalki Avatar?  The Apocalyptic Horse Rider | Unclassified | https://www.youtube.com/watch?v=WKa11G1Jpfs |
 | 20.0 | 32,000 | @yugas-stories (videos) | TV Hanuman vs REAL Hanuman: What Does Hindu Scripture Actually Say? | The Question | https://www.youtube.com/watch?v=XTERsfyLKTQ |
 | 18.09 | 624,000 | @spiritualstoriees (shorts) | Why the Buddha Refused to Forgive Him 🪔 | The Question | https://www.youtube.com/shorts/wygxbDkvwOA |
 | 17.68 | 610,000 | @spiritualstoriees (shorts) | He Spent 14 Years Learning to Walk on Water. His Brother Did It in 1 Minute 🌊 | Unclassified | https://www.youtube.com/shorts/eMG_WKfq06M |
+| 17.58 | 1,600,000 | @indianmonk (videos) | Why Mount Kailash Is Unclimbed? Lord Shiva's Mount Kailash Mystery | The Question | https://www.youtube.com/watch?v=0DLWW-_VN9Y |
 | 17.08 | 222,000 | @MotaToons07 (shorts) | The Sage Who Drank the Entire Ocean! | Unclassified | https://www.youtube.com/shorts/dJS1RQ33AFM |
+| 15.38 | 1,400,000 | @indianmonk (videos) | 15 Most Accurate Predictions Of Kali Yuga By Lord Krishna | The List | https://www.youtube.com/watch?v=F8xaxW5JRRI |
+| 15.38 | 1,400,000 | @indianmonk (videos) | What We Can Learn From Ravana? | The Question | https://www.youtube.com/watch?v=PgUMw636Hsc |
 | 14.89 | 201,000 | @theknowledgestream (videos) | What Makes Hanuman Unlike Anyone Else? | The Question | https://www.youtube.com/watch?v=txrFsZEy3og |
 | 14.2 | 213,000 | @yugas-stories (shorts) | What are Ashta Siddhi of Hanuman ji? | The Question | https://www.youtube.com/shorts/riRRFgN1o5E |
+| 13.19 | 1,200,000 | @indianmonk (videos) | Proof of Multiverse In Ramayana - Explained | The Receipt | https://www.youtube.com/watch?v=TmDjhVYpTqs |
+| 13.19 | 1,200,000 | @indianmonk (videos) | Who Are The 7 Immortals As Per Hindu Scriptures | Unclassified | https://www.youtube.com/watch?v=T9o5LSSotxY |
 | 13.12 | 21,000 | @yugas-stories (videos) | How Did Krishna Die? The Hunter, The Foot, The Curse | The Question | https://www.youtube.com/watch?v=ma0yj1J2VaA |
 | 11.9 | 5,300,000 | @iip (videos) | 9 predictions Shaka Laka Boom Boom made about 2022 | The List | https://www.youtube.com/watch?v=c4RN55MekaU |
 | 11.77 | 153,000 | @MotaToons07 (shorts) | Jatayu’s Forgotten Brother Who Helped Hanuman Find Sita! | Unclassified | https://www.youtube.com/shorts/4IAVsNmJ1yc |
@@ -50,9 +62,13 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 11.4 | 171,000 | @yugas-stories (shorts) | He kicked Vishnu in Chest👀 | Unclassified | https://www.youtube.com/shorts/7eR8pW2voQw |
 | 11.33 | 170,000 | @yugas-stories (shorts) | Who made God’s Weapons? | The Question | https://www.youtube.com/shorts/QHFu0Hk9AYA |
 | 11.21 | 1,900,000 | @iip (shorts) | Indra Waited 101 Years To Know The Self | Unclassified | https://www.youtube.com/shorts/MS_koTFXgRU |
+| 10.99 | 1,000,000 | @indianmonk (videos) | Lord Hanuman Witnesses the Multiverse of the Ramayana | Unclassified | https://www.youtube.com/watch?v=WW99lvWVE4Y |
+| 10.99 | 1,000,000 | @indianmonk (videos) | The Mighty Warrior Who Could End the Mahabharata War In 60 Seconds - Barbarika | The Clock | https://www.youtube.com/watch?v=dcPAVQ-2XNo |
+| 10.99 | 1,000,000 | @indianmonk (videos) | When Lord Krishna Explained Multiverse To Lord Brahma | The Question | https://www.youtube.com/watch?v=Gcmzxeag7M8 |
 | 10.54 | 137,000 | @MotaToons07 (shorts) | The Sage Whose Bones Became Indra’s Mightiest Weapon! | Unclassified | https://www.youtube.com/shorts/kcF0wUAScO8 |
 | 10.15 | 137,000 | @theknowledgestream (videos) | Why Does Everyone Fear Shani Dev? | The Question | https://www.youtube.com/watch?v=0emcDAwQmyM |
 | 9.88 | 341,000 | @spiritualstoriees (shorts) | He Threw His Own Son Into a Fire. The Boy Smiled 🔥 | Unclassified | https://www.youtube.com/shorts/JuekUgVMqZE |
+| 9.35 | 851,000 | @indianmonk (videos) | Dashavatar & Darwin's Theory Of Evolution | Unclassified | https://www.youtube.com/watch?v=uyhM1cXJjRQ |
 | 9.0 | 135,000 | @yugas-stories (shorts) | Kaal Bhairav - Kotwal of Kashi | Unclassified | https://www.youtube.com/shorts/So4NhibCc0E |
 | 8.75 | 14,000 | @yugas-stories (videos) | Madhu and Kaitabh: The Two Demons Who Challenged Lord Vishnu | Unclassified | https://www.youtube.com/watch?v=N9FS2NpiFJk |
 | 8.54 | 111,000 | @MotaToons07 (shorts) | The Demon Even Lord Vishnu Couldn’t Kill! / Rahu & Ketu | Unclassified | https://www.youtube.com/shorts/QTXIM5s7ccE |
@@ -60,20 +76,6 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 8.47 | 127,000 | @yugas-stories (shorts) | Shukaracharya - Guru of Rakshas | Unclassified | https://www.youtube.com/shorts/sbxpvMaE6fg |
 | 8.33 | 125,000 | @yugas-stories (shorts) | What happens after death? | The Question | https://www.youtube.com/shorts/2BY0kyFWomk |
 | 8.29 | 286,000 | @spiritualstoriees (shorts) | Why Is He Smiling Between Two Tigers? 🐯 | The Question | https://www.youtube.com/shorts/DL-r0soM3MI |
-| 8.08 | 105,000 | @MotaToons07 (shorts) | Why Did Lord Krishna Kill Ekalavya? | The Question | https://www.youtube.com/shorts/mllgikDOA2I |
-| 7.67 | 7,000 | @MotaToons07 (videos) | Why Lord Shiva Turned a King Into a Woman / Story of Ila | The Question | https://www.youtube.com/watch?v=7Y4NroQT9uY |
-| 7.67 | 115,000 | @yugas-stories (shorts) | What is Shiva half woman? | The Question | https://www.youtube.com/shorts/UGmBFlB5eYg |
-| 7.66 | 1,600,000 | @faithvsfact-en (videos) | Why Didn't Parshuram Kill Ravan? | The Question | https://www.youtube.com/watch?v=7GQ7L2ISORQ |
-| 7.41 | 1,400,000 | @faithvsfact-en (shorts) | Ravan Lost to Indra in the Battle | Unclassified | https://www.youtube.com/shorts/vnnZhIHyM0g |
-| 7.41 | 1,400,000 | @faithvsfact-en (shorts) | How tall was Kumbhakaran? | The Question | https://www.youtube.com/shorts/UWjpa9rpkwk |
-| 7.18 | 1,500,000 | @faithvsfact-en (videos) | The Original Ramayana Is TOO Brutal to Adapt | Unclassified | https://www.youtube.com/watch?v=5nGDdsKeQZ8 |
-| 7.15 | 93,000 | @MotaToons07 (shorts) | Why Did Lord Krishna Fight Rama’s Greatest Allies? | The Question | https://www.youtube.com/shorts/4XURVMF0AEE |
-| 6.87 | 237,000 | @spiritualstoriees (shorts) | She Begged the Buddha for Her Baby | Unclassified | https://www.youtube.com/shorts/6ln-Jheqzks |
-| 6.6 | 99,000 | @yugas-stories (shorts) | Apsara and The Sage | Unclassified | https://www.youtube.com/shorts/PhAnJMnFRng |
-| 6.53 | 98,000 | @yugas-stories (shorts) | Why Mahadev blesses Demons? | The Question | https://www.youtube.com/shorts/BkJzpwDt65w |
-| 6.52 | 88,000 | @theknowledgestream (videos) | Why the Gods Needed Their Greatest Enemies? | The Question | https://www.youtube.com/watch?v=3ERq3n2dxhU |
-| 6.46 | 84,000 | @MotaToons07 (shorts) | The King Who Tried to Destroy Every Serpent in the World! | Unclassified | https://www.youtube.com/shorts/_pD8JmInxZ4 |
-| 6.35 | 1,200,000 | @faithvsfact-en (shorts) | Ravan was not evil🔱 | Unclassified | https://www.youtube.com/shorts/hZmPLnhu3Wo |
 
 ## 3. Best videos of each channel by views
 
@@ -88,7 +90,7 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 394,000 | 11.42 | A Killer With 999 Fingers Chased Buddha… Buddha Kept Walking |
 | 341,000 | 9.88 | He Threw His Own Son Into a Fire. The Boy Smiled 🔥 |
 | 286,000 | 8.29 | Why Is He Smiling Between Two Tigers? 🐯 |
-| 237,000 | 6.87 | She Begged the Buddha for Her Baby |
+| 240,000 | 6.96 | She Begged the Buddha for Her Baby |
 | 218,000 | 6.32 | The Monkeys Laughed at This Squirrel… Then Ram Spoke 🌊 |
 | 185,000 | 5.36 | What Was He Smuggling for 10 Years? 🌾 |
 
@@ -185,7 +187,7 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 1,600,000 | 7.66 | Why Didn't Parshuram Kill Ravan? |
 | 1,500,000 | 7.18 | The Original Ramayana Is TOO Brutal to Adapt |
 | 1,000,000 | 4.78 | The Original Ramayana Is TOO Brutal to Adapt |
-| 839,000 | 4.01 | The Original Mahabharat Is TOO Brutal to Adapt |
+| 840,000 | 4.02 | The Original Mahabharat Is TOO Brutal to Adapt |
 | 586,000 | 2.8 | Why Didn't Hanuman Ji Kill Bali? |
 | 570,000 | 2.73 | How Valmiki Actually Described Ravan |
 | 485,000 | 2.32 | The Untold Valmiki's Ramayan |
@@ -223,14 +225,45 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 6,500 | 4.06 | Hanuman Ji Discovers the Multiverse of Ramayana! |
 | 5,400 | 3.38 | Pushpak Vimana: The Mysterious Flying Machine of Ramayana |
 
+### Indian Monk - shorts
+
+| Views | x usual | Title |
+|---|---|---|
+| 68,000 | 8.29 | How the universe was created according to hinduism? |
+| 32,000 | 3.9 | Who is the god Indra? |
+| 24,000 | 2.93 | "The wisdom of Gandhari" |
+| 13,000 | 1.59 | The Mahabharata's Hidden Warning: The Cycle of Vengeance |
+| 13,000 | 1.59 | Why Narad Muni Is Known As A Wandering Sage |
+| 11,000 | 1.34 | Brahmashirā astra |
+| 10,000 | 1.22 | The Boy Who Stopped a War With Words |
+| 8,200 | 1.0 | The 28 Day Battle of Lord Krishna & Jambhavan #krishna  #jambavan  #mythology #mahabharat  #ramayan |
+| 7,800 | 0.95 | The Great Serpent Sacrifice: A King's Fiery Revenge |
+| 7,400 | 0.9 | MULTIVERSE IN VEDIC COSMOLOGY |
+
+### Indian Monk - videos
+
+| Views | x usual | Title |
+|---|---|---|
+| 4,200,000 | 46.15 | What Exactly Happened After Mahabharat? |
+| 4,100,000 | 45.05 | How The Universe Was Created According To Hinduism? |
+| 2,700,000 | 29.67 | Why Lord Shiva Worshipped In The Form Of Lingam? |
+| 2,600,000 | 28.57 | Why Lord Shiva Defeated Lord Narasimha? |
+| 2,100,000 | 23.08 | Who Is Kalki Avatar?  The Apocalyptic Horse Rider |
+| 1,600,000 | 17.58 | Why Mount Kailash Is Unclimbed? Lord Shiva's Mount Kailash Mystery |
+| 1,400,000 | 15.38 | 15 Most Accurate Predictions Of Kali Yuga By Lord Krishna |
+| 1,400,000 | 15.38 | What We Can Learn From Ravana? |
+| 1,200,000 | 13.19 | Proof of Multiverse In Ramayana - Explained |
+| 1,200,000 | 13.19 | Who Are The 7 Immortals As Per Hindu Scriptures |
+
 ## 4. Hook formulas among the viral videos
 
 Counted by the skill from the titles in section 2 ("Unclassified" means the title fits none of its 21 formulas).
 
 | Formula | Videos |
 |---|---|
-| Unclassified | 24 |
-| The Question | 23 |
+| The Question | 22 |
+| Unclassified | 22 |
+| The Clock | 2 |
+| The List | 2 |
 | I Tried It | 1 |
-| The Clock | 1 |
-| The List | 1 |
+| The Receipt | 1 |
