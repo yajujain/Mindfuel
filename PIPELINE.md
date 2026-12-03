@@ -33,7 +33,7 @@ The owner is non-technical and reads on a phone. He reviews every video; nothing
   - *Tighten the setup.* The first turn of the story (the moment the trouble starts) lands within 10 seconds. In those 10 seconds the picture changes every 2 to 3 seconds: a new shot, a new figure, or a clear camera move. Cut every setup sentence the turn does not need.
   - *Shorts are 25 to 35 seconds.* If the tale cannot be told in that, pick a simpler tale or tell one episode of it; do not speed the voice up to fit.
   - *Loop the ending (Shorts).* Write the last spoken line so that it runs straight into the first line when the Short replays, and end on a picture close to the opening frame. No long hold or fade to black at the end.
-  - *Close with a question.* After the moral, one short question the viewer can answer in a word or a line, spoken and shown on the moral card; put the same question as the first line of the description. On Shorts the moral and the question together take 4 seconds at most. Never ask for likes or subscriptions in words.
+  - *Close with a question.* After the moral, one short question the viewer can answer in a word or a line, spoken and shown on the moral card; put the same question as the first line of the description. On Shorts the moral and the question together take 4 seconds at most. The question is the invitation to comment; a spoken "like if you agree" is allowed only if it fits inside those 4 seconds.
 - **Constant identity**: a title slip near the start, the red "M" seal (Ukiyo-e) or paper strips (Lightbox), an original plucked-string score, a closing moral card.
 - Never use other people's footage, music, images or voices. Everything is drawn, scored and voiced in code.
 
