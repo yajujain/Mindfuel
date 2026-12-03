@@ -8,7 +8,7 @@ The owner is non-technical and reads on a phone. He reviews every video; nothing
 | Day | Format |
 |---|---|
 | Mon, Wed, Fri | Long video, 1920x1080, about 3 to 4 minutes (380 to 520 spoken words) |
-| Tue, Thu, Sat | Short, 1080x1920, 40 to 55 seconds (110 to 130 spoken words) |
+| Tue, Thu, Sat | Short, 1080x1920, 25 to 35 seconds (60 to 85 spoken words) |
 | Sun | nothing |
 
 ## Choices that are fixed
@@ -28,6 +28,12 @@ The owner is non-technical and reads on a phone. He reviews every video; nothing
 - **Rotation of sources**: do not repeat a source two days running; over a week aim for one each of Panchatantra or another animal fable, Mahabharata, Ramayana, Arabian Nights, a folk tale from another part of the world, and a real-life story. Spread the folk tales across regions (Africa, East Asia, Europe, the Americas, the Middle East, the Pacific) rather than returning to one. The folk-tale slot also covers old teaching stories: Zen monk tales, Sufi tales (Mulla Nasruddin), Taoist parables (the farmer and his horse), the Buddha's parables and Jataka tales, and Indian village tales (Tenali Rama, Birbal). Style follows the same rule: animals -> Ukiyo-e, people -> Lightbox. The owner pointed to the channel @spiritualstoriees as a reference for the kind of story only: take the old tale from its traditional source and write our own script; never copy that channel's wording, titles or pictures.
 - **Family-friendly only**: the owner asked for decent tales. Skip stories that turn on sex, adultery, torture or graphic killing, and tell any death plainly and briefly. Many Arabian Nights tales fail this test; choose the ones that pass (for example the Fisherman and the Jinni, Sinbad's voyages, the Ebony Horse) and leave out the frame story's violence.
 - **Tell the old tale, not a modern version**: work from the traditional story and name where it comes from (people, region or collection). Do not borrow names, scenes, songs or character designs from films, cartoons or modern retellings, and do not copy a translator's wording. For living traditions, tell the story respectfully and say whose it is; skip sacred or restricted stories.
+- **Holding the viewer** (set by the owner 2026-12-03, after the first Short's retention graph showed a quarter of viewers leaving between seconds 4 and 15 and almost none after that). These rules apply to every video and override anything looser below:
+  - *Open on the hook.* The narrator speaks at 0.0 s over a bright picture that is already moving. No fade from black and no title card before the hook; the title slip may sit small in a corner while the hook plays.
+  - *Tighten the setup.* The first turn of the story (the moment the trouble starts) lands within 10 seconds. In those 10 seconds the picture changes every 2 to 3 seconds: a new shot, a new figure, or a clear camera move. Cut every setup sentence the turn does not need.
+  - *Shorts are 25 to 35 seconds.* If the tale cannot be told in that, pick a simpler tale or tell one episode of it; do not speed the voice up to fit.
+  - *Loop the ending (Shorts).* Write the last spoken line so that it runs straight into the first line when the Short replays, and end on a picture close to the opening frame. No long hold or fade to black at the end.
+  - *Close with a question.* After the moral, one short question the viewer can answer in a word or a line, spoken and shown on the moral card; put the same question as the first line of the description. On Shorts the moral and the question together take 4 seconds at most. Never ask for likes or subscriptions in words.
 - **Constant identity**: a title slip near the start, the red "M" seal (Ukiyo-e) or paper strips (Lightbox), an original plucked-string score, a closing moral card.
 - Never use other people's footage, music, images or voices. Everything is drawn, scored and voiced in code.
 
