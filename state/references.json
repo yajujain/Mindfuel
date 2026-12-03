@@ -27,6 +27,15 @@
     "videos"
    ],
    "added": "2026-12-03"
+  },
+  {
+   "handle": "theknowledgestream",
+   "why": "Long videos on Indian mythology and history, question-led titles (reference for long-video topics and titles)",
+   "added": "2026-12-04",
+   "tabs": [
+    "shorts",
+    "videos"
+   ]
   }
  ]
 }

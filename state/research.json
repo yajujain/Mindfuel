@@ -1,5 +1,5 @@
 {
- "at": 1796325247.6056182,
+ "at": 1796325360.4681218,
  "date": "2026-12-04",
  "channels": [
   {
@@ -46,10 +46,28 @@
    "n": 48,
    "median": 445500,
    "best": 5300000
+  },
+  {
+   "label": "@theknowledgestream (videos)",
+   "handle": "theknowledgestream",
+   "name": "The Knowledge Stream",
+   "tab": "videos",
+   "n": 20,
+   "median": 13500,
+   "best": 953000
   }
  ],
- "videos": 189,
+ "videos": 209,
  "top": [
+  {
+   "channel": "@theknowledgestream (videos)",
+   "title": "Garuda: The Bird Who Challenged the Gods",
+   "views": 953000,
+   "median": 13500,
+   "multiple": 70.59,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=nokQ0NQ5rD0"
+  },
   {
    "channel": "@MotaToons07 (shorts)",
    "title": "He Starved for 48 Days\u2026 Then Gave Away His Food! \ud83d\ude33",
@@ -76,6 +94,15 @@
    "multiple": 25.96,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/JB8OOUeZ3ps"
+  },
+  {
+   "channel": "@theknowledgestream (videos)",
+   "title": "Why Is Ashwatthama Still Alive After Thousands of Years?",
+   "views": 342000,
+   "median": 13500,
+   "multiple": 25.33,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=-5Y3zS6otdE"
   },
   {
    "channel": "@spiritualstoriees (shorts)",
@@ -112,6 +139,15 @@
    "multiple": 17.08,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/dJS1RQ33AFM"
+  },
+  {
+   "channel": "@theknowledgestream (videos)",
+   "title": "What Makes Hanuman Unlike Anyone Else?",
+   "views": 201000,
+   "median": 13500,
+   "multiple": 14.89,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=txrFsZEy3og"
   },
   {
    "channel": "@iip (videos)",
@@ -175,6 +211,15 @@
    "multiple": 10.54,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/kcF0wUAScO8"
+  },
+  {
+   "channel": "@theknowledgestream (videos)",
+   "title": "Why Does Everyone Fear Shani Dev?",
+   "views": 137000,
+   "median": 13500,
+   "multiple": 10.15,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=0emcDAwQmyM"
   },
   {
    "channel": "@spiritualstoriees (shorts)",
@@ -242,11 +287,20 @@
   {
    "channel": "@spiritualstoriees (shorts)",
    "title": "She Begged the Buddha for Her Baby",
-   "views": 235000,
+   "views": 237000,
    "median": 34500,
-   "multiple": 6.81,
+   "multiple": 6.87,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/6ln-Jheqzks"
+  },
+  {
+   "channel": "@theknowledgestream (videos)",
+   "title": "Why the Gods Needed Their Greatest Enemies?",
+   "views": 88000,
+   "median": 13500,
+   "multiple": 6.52,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=3ERq3n2dxhU"
   },
   {
    "channel": "@MotaToons07 (shorts)",
@@ -454,57 +508,12 @@
    "multiple": 3.54,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/5ZoQeI_o-ts"
-  },
-  {
-   "channel": "@iip (videos)",
-   "title": "Why is Malayalam so Mysterious?",
-   "views": 1500000,
-   "median": 445500,
-   "multiple": 3.37,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=-xWcASE_-mc"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "Charaiveti: Keep Walking Was Said to a Prince Fleeing His Sacrifice",
-   "views": 553000,
-   "median": 169500,
-   "multiple": 3.26,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/nFFb4q8PdZ4"
-  },
-  {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "The Buddha Walked Between Two Armies With No Weapon \u2694\ufe0f",
-   "views": 112000,
-   "median": 34500,
-   "multiple": 3.25,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/Dvrumsz_inM"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "His Father Called It Dharma. Shvetaketu Refused and Changed the Rule.",
-   "views": 542000,
-   "median": 169500,
-   "multiple": 3.2,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/v3L6yHO9jMg"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "Sent Away With 400 Malnourished Cows, He Came Back Shining. Who Taught Him?",
-   "views": 522000,
-   "median": 169500,
-   "multiple": 3.08,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/vKzXQu0maPE"
   }
  ],
  "formulas": {
+  "Unclassified": 31,
   "I Tried It": 1,
-  "Unclassified": 33,
-  "The Question": 14,
+  "The Question": 16,
   "The List": 1,
   "The Impossible Claim": 1
  }
