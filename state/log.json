@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -74,6 +74,18 @@
    "voice": "bm_fable",
    "title": "",
    "status": "approved style test (version 2), not uploaded"
+  },
+  {
+   "date": "2026-12-04",
+   "format": "long",
+   "style": "lightbox",
+   "source": "Ramayana (Ayodhya Kanda; Yuddha Kanda for the return)",
+   "story": "Bharata and Rama's Sandals",
+   "voice": "bm_fable",
+   "title": "Why a Pair of Sandals Ruled Ayodhya for 14 Years",
+   "status": "uploaded private 2026-12-04, sent for review",
+   "youtube_id": "hgU3TSXjW20",
+   "viral_pattern": "why-question with a number; a little-told character and one extreme act with a reversal"
   }
  ]
 }
