@@ -4,7 +4,7 @@ set -e
 HERE=$(cd "$(dirname "$0")" && pwd)
 TOOLS=${TOOLS:-$HOME/tools}; export KOKORO_DIR=${KOKORO_DIR:-$HOME/models/kokoro}
 mkdir -p "$TOOLS" "$KOKORO_DIR"
-pip install --break-system-packages -q numpy scipy soundfile soxr numba pillow pyworld kokoro-onnx "earshot @ git+https://github.com/Leonxlnx/earshot"
+pip install --break-system-packages -q numpy scipy soundfile soxr numba pillow pyworld kokoro-onnx yt-dlp "earshot @ git+https://github.com/Leonxlnx/earshot"
 B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 [ -s "$KOKORO_DIR/kokoro.onnx" ] || curl -sSfL -o "$KOKORO_DIR/kokoro.onnx" "$B/kokoro-v1.0.onnx"
 [ -s "$KOKORO_DIR/voices.bin" ] || curl -sSfL -o "$KOKORO_DIR/voices.bin" "$B/voices-v1.0.bin"
