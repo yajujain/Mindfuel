@@ -1,5 +1,5 @@
 {
- "at": 1796325496.5888617,
+ "at": 1796325581.6529965,
  "date": "2026-12-04",
  "channels": [
   {
@@ -73,10 +73,55 @@
    "n": 39,
    "median": 209000,
    "best": 1600000
+  },
+  {
+   "label": "@yugas-stories (shorts)",
+   "handle": "yugas-stories",
+   "name": "Yugas",
+   "tab": "shorts",
+   "n": 81,
+   "median": 15000,
+   "best": 352000
+  },
+  {
+   "label": "@yugas-stories (videos)",
+   "handle": "yugas-stories",
+   "name": "Yugas",
+   "tab": "videos",
+   "n": 29,
+   "median": 1600,
+   "best": 454000
   }
  ],
- "videos": 327,
+ "videos": 437,
  "top": [
+  {
+   "channel": "@yugas-stories (videos)",
+   "title": "Lord Ram Followed Every Rule, Krishna Broke Them All. WHY?",
+   "views": 454000,
+   "median": 1600,
+   "multiple": 283.75,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=V9iEwBdAj2E"
+  },
+  {
+   "channel": "@yugas-stories (videos)",
+   "title": "Krishna's REAL Vishwaroop - Far More Terrifying Than TV Shows",
+   "views": 318000,
+   "median": 1600,
+   "multiple": 198.75,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=sccWnzucWhg"
+  },
+  {
+   "channel": "@yugas-stories (videos)",
+   "title": "Why Shiva Destroys What Vishnu Protects",
+   "views": 130000,
+   "median": 1600,
+   "multiple": 81.25,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=iEXh0uC8FhA"
+  },
   {
    "channel": "@theknowledgestream (videos)",
    "title": "Garuda: The Bird Who Challenged the Gods",
@@ -132,6 +177,33 @@
    "url": "https://www.youtube.com/shorts/Zx5N8iVWCl4"
   },
   {
+   "channel": "@yugas-stories (shorts)",
+   "title": "Why is Brahma-hatya the Greatest Sin",
+   "views": 352000,
+   "median": 15000,
+   "multiple": 23.47,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/shorts/b1eHXYciwu8"
+  },
+  {
+   "channel": "@yugas-stories (videos)",
+   "title": "All 10 Avatars of Lord Vishnu in 10 minutes l Dashavatara",
+   "views": 37000,
+   "median": 1600,
+   "multiple": 23.12,
+   "formula": "The Clock",
+   "url": "https://www.youtube.com/watch?v=sJQHbd_UgaU"
+  },
+  {
+   "channel": "@yugas-stories (videos)",
+   "title": "TV Hanuman vs REAL Hanuman: What Does Hindu Scripture Actually Say?",
+   "views": 32000,
+   "median": 1600,
+   "multiple": 20.0,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=XTERsfyLKTQ"
+  },
+  {
    "channel": "@spiritualstoriees (shorts)",
    "title": "Why the Buddha Refused to Forgive Him \ud83e\ude94",
    "views": 624000,
@@ -166,6 +238,24 @@
    "multiple": 14.89,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=txrFsZEy3og"
+  },
+  {
+   "channel": "@yugas-stories (shorts)",
+   "title": "What are Ashta Siddhi of Hanuman ji?",
+   "views": 213000,
+   "median": 15000,
+   "multiple": 14.2,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/shorts/riRRFgN1o5E"
+  },
+  {
+   "channel": "@yugas-stories (videos)",
+   "title": "How Did Krishna Die? The Hunter, The Foot, The Curse",
+   "views": 21000,
+   "median": 1600,
+   "multiple": 13.12,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=ma0yj1J2VaA"
   },
   {
    "channel": "@iip (videos)",
@@ -213,6 +303,24 @@
    "url": "https://www.youtube.com/shorts/inMnBGvxihc"
   },
   {
+   "channel": "@yugas-stories (shorts)",
+   "title": "He kicked Vishnu in Chest\ud83d\udc40",
+   "views": 171000,
+   "median": 15000,
+   "multiple": 11.4,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/7eR8pW2voQw"
+  },
+  {
+   "channel": "@yugas-stories (shorts)",
+   "title": "Who made God\u2019s Weapons?",
+   "views": 170000,
+   "median": 15000,
+   "multiple": 11.33,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/shorts/QHFu0Hk9AYA"
+  },
+  {
    "channel": "@iip (shorts)",
    "title": "Indra Waited 101 Years To Know The Self",
    "views": 1900000,
@@ -249,6 +357,24 @@
    "url": "https://www.youtube.com/shorts/JuekUgVMqZE"
   },
   {
+   "channel": "@yugas-stories (shorts)",
+   "title": "Kaal Bhairav - Kotwal of Kashi",
+   "views": 135000,
+   "median": 15000,
+   "multiple": 9.0,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/So4NhibCc0E"
+  },
+  {
+   "channel": "@yugas-stories (videos)",
+   "title": "Madhu and Kaitabh: The Two Demons Who Challenged Lord Vishnu",
+   "views": 14000,
+   "median": 1600,
+   "multiple": 8.75,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=N9FS2NpiFJk"
+  },
+  {
    "channel": "@MotaToons07 (shorts)",
    "title": "The Demon Even Lord Vishnu Couldn\u2019t Kill! | Rahu & Ketu",
    "views": 111000,
@@ -265,6 +391,24 @@
    "multiple": 8.54,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/eO58X5lGBm4"
+  },
+  {
+   "channel": "@yugas-stories (shorts)",
+   "title": "Shukaracharya - Guru of Rakshas",
+   "views": 127000,
+   "median": 15000,
+   "multiple": 8.47,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/sbxpvMaE6fg"
+  },
+  {
+   "channel": "@yugas-stories (shorts)",
+   "title": "What happens after death?",
+   "views": 125000,
+   "median": 15000,
+   "multiple": 8.33,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/shorts/2BY0kyFWomk"
   },
   {
    "channel": "@spiritualstoriees (shorts)",
@@ -292,6 +436,15 @@
    "multiple": 7.67,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=7Y4NroQT9uY"
+  },
+  {
+   "channel": "@yugas-stories (shorts)",
+   "title": "What is Shiva half woman?",
+   "views": 115000,
+   "median": 15000,
+   "multiple": 7.67,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/shorts/UGmBFlB5eYg"
   },
   {
    "channel": "@faithvsfact-en (videos)",
@@ -348,6 +501,24 @@
    "url": "https://www.youtube.com/shorts/6ln-Jheqzks"
   },
   {
+   "channel": "@yugas-stories (shorts)",
+   "title": "Apsara and The Sage",
+   "views": 99000,
+   "median": 15000,
+   "multiple": 6.6,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/PhAnJMnFRng"
+  },
+  {
+   "channel": "@yugas-stories (shorts)",
+   "title": "Why Mahadev blesses Demons?",
+   "views": 98000,
+   "median": 15000,
+   "multiple": 6.53,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/shorts/BkJzpwDt65w"
+  },
+  {
    "channel": "@theknowledgestream (videos)",
    "title": "Why the Gods Needed Their Greatest Enemies?",
    "views": 88000,
@@ -373,166 +544,13 @@
    "multiple": 6.35,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/hZmPLnhu3Wo"
-  },
-  {
-   "channel": "@faithvsfact-en (shorts)",
-   "title": "Calculating the size of Nandiji and Shivji is\ud83d\udd31",
-   "views": 1200000,
-   "median": 189000,
-   "multiple": 6.35,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/XPWJGGvpA28"
-  },
-  {
-   "channel": "@faithvsfact-en (shorts)",
-   "title": "The Asura who almost became Immortal\ud83d\udd31",
-   "views": 1200000,
-   "median": 189000,
-   "multiple": 6.35,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/pIDse6hnRoo"
-  },
-  {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "The Monkeys Laughed at This Squirrel\u2026 Then Ram Spoke \ud83c\udf0a",
-   "views": 218000,
-   "median": 34500,
-   "multiple": 6.32,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/bfP7JBWcqLE"
-  },
-  {
-   "channel": "@iip (videos)",
-   "title": "Where are they now? Indians from 1967",
-   "views": 2800000,
-   "median": 445500,
-   "multiple": 6.29,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=AICnH7QYmvM"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "Apala \u2013 The Girl Who Made a Deal With Indra",
-   "views": 1000000,
-   "median": 169500,
-   "multiple": 5.9,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/m3lERqecpyc"
-  },
-  {
-   "channel": "@faithvsfact-en (shorts)",
-   "title": "The Strongest Astra\ud83d\udd31",
-   "views": 1100000,
-   "median": 189000,
-   "multiple": 5.82,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/UefN3_XrRok"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "She Vanished When He Broke The Vow \ud83d\udca8 #mythology #shortsfeed",
-   "views": 946000,
-   "median": 169500,
-   "multiple": 5.58,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/8d_UuAV91Pc"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "Narada Knew Many Sciences. He Was Still Miserable.",
-   "views": 946000,
-   "median": 169500,
-   "multiple": 5.58,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/khxUvWsxYyg"
-  },
-  {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "What Was He Smuggling for 10 Years? \ud83c\udf3e",
-   "views": 185000,
-   "median": 34500,
-   "multiple": 5.36,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/R38NaVoNzGc"
-  },
-  {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "They Fired Every Weapon at Him. He Never Opened His Eyes \ud83c\udf38",
-   "views": 172000,
-   "median": 34500,
-   "multiple": 4.99,
-   "formula": "The Impossible Claim",
-   "url": "https://www.youtube.com/shorts/7_QfNllD3wU"
-  },
-  {
-   "channel": "@faithvsfact-en (shorts)",
-   "title": "How Krishna lifted a whole mountain\ud83d\udd31",
-   "views": 941000,
-   "median": 189000,
-   "multiple": 4.98,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/zk6COfUOYjA"
-  },
-  {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "Every Tree Was Chopped Down Except This One \ud83c\udf33",
-   "views": 168000,
-   "median": 34500,
-   "multiple": 4.87,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/EOxv22kNVo4"
-  },
-  {
-   "channel": "@faithvsfact-en (videos)",
-   "title": "The Original Ramayana Is TOO Brutal to Adapt",
-   "views": 1000000,
-   "median": 209000,
-   "multiple": 4.78,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=Vh4N3r1XQyw"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "He Was Mocked For His Body, But His Mind Was Divine #mythology #wisdom #shorts",
-   "views": 809000,
-   "median": 169500,
-   "multiple": 4.77,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/YkwQOtqk5wA"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "His Father Humbled Him With a Cup of Salt Water",
-   "views": 802000,
-   "median": 169500,
-   "multiple": 4.73,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/eZY4UTqlt7A"
-  },
-  {
-   "channel": "@iip (videos)",
-   "title": "why is Manike Mage Hithe so catchy?",
-   "views": 2100000,
-   "median": 445500,
-   "multiple": 4.71,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=luWjLfTw0lk"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "Saranyu \u2013 the mother of Yam Dev",
-   "views": 768000,
-   "median": 169500,
-   "multiple": 4.53,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/RJ9FpQtO084"
   }
  ],
  "formulas": {
-  "Unclassified": 31,
+  "The Question": 23,
+  "Unclassified": 24,
   "I Tried It": 1,
-  "The Question": 16,
-  "The List": 1,
-  "The Impossible Claim": 1
+  "The Clock": 1,
+  "The List": 1
  }
 }
