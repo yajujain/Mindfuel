@@ -1,5 +1,5 @@
 {
- "at": 1796325360.4681218,
+ "at": 1796325496.5888617,
  "date": "2026-12-04",
  "channels": [
   {
@@ -55,9 +55,27 @@
    "n": 20,
    "median": 13500,
    "best": 953000
+  },
+  {
+   "label": "@faithvsfact-en (shorts)",
+   "handle": "faithvsfact-en",
+   "name": "FaithvsFact",
+   "tab": "shorts",
+   "n": 79,
+   "median": 189000,
+   "best": 1400000
+  },
+  {
+   "label": "@faithvsfact-en (videos)",
+   "handle": "faithvsfact-en",
+   "name": "FaithvsFact",
+   "tab": "videos",
+   "n": 39,
+   "median": 209000,
+   "best": 1600000
   }
  ],
- "videos": 209,
+ "videos": 327,
  "top": [
   {
    "channel": "@theknowledgestream (videos)",
@@ -276,6 +294,42 @@
    "url": "https://www.youtube.com/watch?v=7Y4NroQT9uY"
   },
   {
+   "channel": "@faithvsfact-en (videos)",
+   "title": "Why Didn't Parshuram Kill Ravan?",
+   "views": 1600000,
+   "median": 209000,
+   "multiple": 7.66,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=7GQ7L2ISORQ"
+  },
+  {
+   "channel": "@faithvsfact-en (shorts)",
+   "title": "Ravan Lost to Indra in the Battle",
+   "views": 1400000,
+   "median": 189000,
+   "multiple": 7.41,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/vnnZhIHyM0g"
+  },
+  {
+   "channel": "@faithvsfact-en (shorts)",
+   "title": "How tall was Kumbhakaran?",
+   "views": 1400000,
+   "median": 189000,
+   "multiple": 7.41,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/shorts/UWjpa9rpkwk"
+  },
+  {
+   "channel": "@faithvsfact-en (videos)",
+   "title": "The Original Ramayana Is TOO Brutal to Adapt",
+   "views": 1500000,
+   "median": 209000,
+   "multiple": 7.18,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=5nGDdsKeQZ8"
+  },
+  {
    "channel": "@MotaToons07 (shorts)",
    "title": "Why Did Lord Krishna Fight Rama\u2019s Greatest Allies?",
    "views": 93000,
@@ -312,6 +366,33 @@
    "url": "https://www.youtube.com/shorts/_pD8JmInxZ4"
   },
   {
+   "channel": "@faithvsfact-en (shorts)",
+   "title": "Ravan was not evil\ud83d\udd31",
+   "views": 1200000,
+   "median": 189000,
+   "multiple": 6.35,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/hZmPLnhu3Wo"
+  },
+  {
+   "channel": "@faithvsfact-en (shorts)",
+   "title": "Calculating the size of Nandiji and Shivji is\ud83d\udd31",
+   "views": 1200000,
+   "median": 189000,
+   "multiple": 6.35,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/XPWJGGvpA28"
+  },
+  {
+   "channel": "@faithvsfact-en (shorts)",
+   "title": "The Asura who almost became Immortal\ud83d\udd31",
+   "views": 1200000,
+   "median": 189000,
+   "multiple": 6.35,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/pIDse6hnRoo"
+  },
+  {
    "channel": "@spiritualstoriees (shorts)",
    "title": "The Monkeys Laughed at This Squirrel\u2026 Then Ram Spoke \ud83c\udf0a",
    "views": 218000,
@@ -337,6 +418,15 @@
    "multiple": 5.9,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/m3lERqecpyc"
+  },
+  {
+   "channel": "@faithvsfact-en (shorts)",
+   "title": "The Strongest Astra\ud83d\udd31",
+   "views": 1100000,
+   "median": 189000,
+   "multiple": 5.82,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/UefN3_XrRok"
   },
   {
    "channel": "@iip (shorts)",
@@ -375,6 +465,15 @@
    "url": "https://www.youtube.com/shorts/7_QfNllD3wU"
   },
   {
+   "channel": "@faithvsfact-en (shorts)",
+   "title": "How Krishna lifted a whole mountain\ud83d\udd31",
+   "views": 941000,
+   "median": 189000,
+   "multiple": 4.98,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/shorts/zk6COfUOYjA"
+  },
+  {
    "channel": "@spiritualstoriees (shorts)",
    "title": "Every Tree Was Chopped Down Except This One \ud83c\udf33",
    "views": 168000,
@@ -382,6 +481,15 @@
    "multiple": 4.87,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/EOxv22kNVo4"
+  },
+  {
+   "channel": "@faithvsfact-en (videos)",
+   "title": "The Original Ramayana Is TOO Brutal to Adapt",
+   "views": 1000000,
+   "median": 209000,
+   "multiple": 4.78,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=Vh4N3r1XQyw"
   },
   {
    "channel": "@iip (shorts)",
@@ -418,96 +526,6 @@
    "multiple": 4.53,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/RJ9FpQtO084"
-  },
-  {
-   "channel": "@iip (videos)",
-   "title": "Why does Bengali sound so sweet?",
-   "views": 1800000,
-   "median": 445500,
-   "multiple": 4.04,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=k93eOY9GbRI"
-  },
-  {
-   "channel": "@MotaToons07 (videos)",
-   "title": "The Sage Who Kicked Lord Vishnu in the Chest",
-   "views": 3600,
-   "median": 912,
-   "multiple": 3.95,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=tjY-fKLN3vo"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "Indra Caught His Own Clone With His Wife",
-   "views": 656000,
-   "median": 169500,
-   "multiple": 3.87,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/3hEREDf2aWw"
-  },
-  {
-   "channel": "@iip (videos)",
-   "title": "Why does Telugu sound so Musical?",
-   "views": 1700000,
-   "median": 445500,
-   "multiple": 3.82,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=GFoj0vG_vs4"
-  },
-  {
-   "channel": "@MotaToons07 (shorts)",
-   "title": "Why Arjuna\u2019s Own Wife Wanted His Son to Kill Him!",
-   "views": 49000,
-   "median": 13000,
-   "multiple": 3.77,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/yoOpxLnk9uk"
-  },
-  {
-   "channel": "@MotaToons07 (shorts)",
-   "title": "Karna Knew Indra\u2019s Plan\u2026 But Still Gave Away His Armor!",
-   "views": 49000,
-   "median": 13000,
-   "multiple": 3.77,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/W4k8Wu2vZa8"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "Sarma \u2013 the loyal dog of Indra",
-   "views": 633000,
-   "median": 169500,
-   "multiple": 3.73,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/VsIZF_mcMWU"
-  },
-  {
-   "channel": "@MotaToons07 (shorts)",
-   "title": "Dhruva the pole star\u2b50",
-   "views": 47000,
-   "median": 13000,
-   "multiple": 3.62,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/WQznQkH9C-A"
-  },
-  {
-   "channel": "@iip (videos)",
-   "title": "Indians from 1967 talk about the future",
-   "views": 1600000,
-   "median": 445500,
-   "multiple": 3.59,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=aFmwPiuElsE"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "He Ate a Stranger's Leftovers, Then Refused His Water",
-   "views": 600000,
-   "median": 169500,
-   "multiple": 3.54,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/5ZoQeI_o-ts"
   }
  ],
  "formulas": {

@@ -1,6 +1,6 @@
 # Viral reference: the channels the owner shared, and what works on them
 
-Refreshed 2026-12-04 by `tools/research.py` from public YouTube listings (209 videos), ranked with the youtube-agent-skill's `yt-viral` tool.
+Refreshed 2026-12-04 by `tools/research.py` from public YouTube listings (327 videos), ranked with the youtube-agent-skill's `yt-viral` tool.
 Every automated run reads this file before it picks and titles a story. **Use it for the kind of story and the shape of the hook and title only. Never copy a title, a script, a picture or a character design.**
 
 ## 1. Reference channels
@@ -13,6 +13,8 @@ Every automated run reads this file before it picks and titles a story. **Use it
 | India in Pixels by Ashris | https://www.youtube.com/@iip | India in Pixels: explainers on Indian languages, history and culture (topic ideas) | 2026-12-03 | shorts | 58 | 169,500 | 4,400,000 |
 | India in Pixels by Ashris | https://www.youtube.com/@iip | India in Pixels: explainers on Indian languages, history and culture (topic ideas) | 2026-12-03 | videos | 48 | 445,500 | 5,300,000 |
 | The Knowledge Stream | https://www.youtube.com/@theknowledgestream | Long videos on Indian mythology and history, question-led titles (reference for long-video topics and titles) | 2026-12-04 | videos | 20 | 13,500 | 953,000 |
+| FaithvsFact | https://www.youtube.com/@faithvsfact-en | Ramayana and Mahabharata facts from the original texts: little-known episodes, 'what the text actually says', question titles (Shorts and long videos) | 2026-12-04 | shorts | 79 | 189,000 | 1,400,000 |
+| FaithvsFact | https://www.youtube.com/@faithvsfact-en | Ramayana and Mahabharata facts from the original texts: little-known episodes, 'what the text actually says', question titles (Shorts and long videos) | 2026-12-04 | videos | 39 | 209,000 | 1,600,000 |
 
 ## 2. Viral videos: how far each beat its own channel
 
@@ -44,32 +46,32 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 8.29 | 286,000 | @spiritualstoriees (shorts) | Why Is He Smiling Between Two Tigers? 🐯 | The Question | https://www.youtube.com/shorts/DL-r0soM3MI |
 | 8.08 | 105,000 | @MotaToons07 (shorts) | Why Did Lord Krishna Kill Ekalavya? | The Question | https://www.youtube.com/shorts/mllgikDOA2I |
 | 7.67 | 7,000 | @MotaToons07 (videos) | Why Lord Shiva Turned a King Into a Woman / Story of Ila | The Question | https://www.youtube.com/watch?v=7Y4NroQT9uY |
+| 7.66 | 1,600,000 | @faithvsfact-en (videos) | Why Didn't Parshuram Kill Ravan? | The Question | https://www.youtube.com/watch?v=7GQ7L2ISORQ |
+| 7.41 | 1,400,000 | @faithvsfact-en (shorts) | Ravan Lost to Indra in the Battle | Unclassified | https://www.youtube.com/shorts/vnnZhIHyM0g |
+| 7.41 | 1,400,000 | @faithvsfact-en (shorts) | How tall was Kumbhakaran? | The Question | https://www.youtube.com/shorts/UWjpa9rpkwk |
+| 7.18 | 1,500,000 | @faithvsfact-en (videos) | The Original Ramayana Is TOO Brutal to Adapt | Unclassified | https://www.youtube.com/watch?v=5nGDdsKeQZ8 |
 | 7.15 | 93,000 | @MotaToons07 (shorts) | Why Did Lord Krishna Fight Rama’s Greatest Allies? | The Question | https://www.youtube.com/shorts/4XURVMF0AEE |
 | 6.87 | 237,000 | @spiritualstoriees (shorts) | She Begged the Buddha for Her Baby | Unclassified | https://www.youtube.com/shorts/6ln-Jheqzks |
 | 6.52 | 88,000 | @theknowledgestream (videos) | Why the Gods Needed Their Greatest Enemies? | The Question | https://www.youtube.com/watch?v=3ERq3n2dxhU |
 | 6.46 | 84,000 | @MotaToons07 (shorts) | The King Who Tried to Destroy Every Serpent in the World! | Unclassified | https://www.youtube.com/shorts/_pD8JmInxZ4 |
+| 6.35 | 1,200,000 | @faithvsfact-en (shorts) | Ravan was not evil🔱 | Unclassified | https://www.youtube.com/shorts/hZmPLnhu3Wo |
+| 6.35 | 1,200,000 | @faithvsfact-en (shorts) | Calculating the size of Nandiji and Shivji is🔱 | Unclassified | https://www.youtube.com/shorts/XPWJGGvpA28 |
+| 6.35 | 1,200,000 | @faithvsfact-en (shorts) | The Asura who almost became Immortal🔱 | Unclassified | https://www.youtube.com/shorts/pIDse6hnRoo |
 | 6.32 | 218,000 | @spiritualstoriees (shorts) | The Monkeys Laughed at This Squirrel… Then Ram Spoke 🌊 | Unclassified | https://www.youtube.com/shorts/bfP7JBWcqLE |
 | 6.29 | 2,800,000 | @iip (videos) | Where are they now? Indians from 1967 | Unclassified | https://www.youtube.com/watch?v=AICnH7QYmvM |
 | 5.9 | 1,000,000 | @iip (shorts) | Apala – The Girl Who Made a Deal With Indra | Unclassified | https://www.youtube.com/shorts/m3lERqecpyc |
+| 5.82 | 1,100,000 | @faithvsfact-en (shorts) | The Strongest Astra🔱 | Unclassified | https://www.youtube.com/shorts/UefN3_XrRok |
 | 5.58 | 946,000 | @iip (shorts) | She Vanished When He Broke The Vow 💨 #mythology #shortsfeed | Unclassified | https://www.youtube.com/shorts/8d_UuAV91Pc |
 | 5.58 | 946,000 | @iip (shorts) | Narada Knew Many Sciences. He Was Still Miserable. | Unclassified | https://www.youtube.com/shorts/khxUvWsxYyg |
 | 5.36 | 185,000 | @spiritualstoriees (shorts) | What Was He Smuggling for 10 Years? 🌾 | The Question | https://www.youtube.com/shorts/R38NaVoNzGc |
 | 4.99 | 172,000 | @spiritualstoriees (shorts) | They Fired Every Weapon at Him. He Never Opened His Eyes 🌸 | The Impossible Claim | https://www.youtube.com/shorts/7_QfNllD3wU |
+| 4.98 | 941,000 | @faithvsfact-en (shorts) | How Krishna lifted a whole mountain🔱 | The Question | https://www.youtube.com/shorts/zk6COfUOYjA |
 | 4.87 | 168,000 | @spiritualstoriees (shorts) | Every Tree Was Chopped Down Except This One 🌳 | Unclassified | https://www.youtube.com/shorts/EOxv22kNVo4 |
+| 4.78 | 1,000,000 | @faithvsfact-en (videos) | The Original Ramayana Is TOO Brutal to Adapt | Unclassified | https://www.youtube.com/watch?v=Vh4N3r1XQyw |
 | 4.77 | 809,000 | @iip (shorts) | He Was Mocked For His Body, But His Mind Was Divine #mythology #wisdom #shorts | Unclassified | https://www.youtube.com/shorts/YkwQOtqk5wA |
 | 4.73 | 802,000 | @iip (shorts) | His Father Humbled Him With a Cup of Salt Water | Unclassified | https://www.youtube.com/shorts/eZY4UTqlt7A |
 | 4.71 | 2,100,000 | @iip (videos) | why is Manike Mage Hithe so catchy? | The Question | https://www.youtube.com/watch?v=luWjLfTw0lk |
 | 4.53 | 768,000 | @iip (shorts) | Saranyu – the mother of Yam Dev | Unclassified | https://www.youtube.com/shorts/RJ9FpQtO084 |
-| 4.04 | 1,800,000 | @iip (videos) | Why does Bengali sound so sweet? | The Question | https://www.youtube.com/watch?v=k93eOY9GbRI |
-| 3.95 | 3,600 | @MotaToons07 (videos) | The Sage Who Kicked Lord Vishnu in the Chest | Unclassified | https://www.youtube.com/watch?v=tjY-fKLN3vo |
-| 3.87 | 656,000 | @iip (shorts) | Indra Caught His Own Clone With His Wife | Unclassified | https://www.youtube.com/shorts/3hEREDf2aWw |
-| 3.82 | 1,700,000 | @iip (videos) | Why does Telugu sound so Musical? | The Question | https://www.youtube.com/watch?v=GFoj0vG_vs4 |
-| 3.77 | 49,000 | @MotaToons07 (shorts) | Why Arjuna’s Own Wife Wanted His Son to Kill Him! | The Question | https://www.youtube.com/shorts/yoOpxLnk9uk |
-| 3.77 | 49,000 | @MotaToons07 (shorts) | Karna Knew Indra’s Plan… But Still Gave Away His Armor! | Unclassified | https://www.youtube.com/shorts/W4k8Wu2vZa8 |
-| 3.73 | 633,000 | @iip (shorts) | Sarma – the loyal dog of Indra | Unclassified | https://www.youtube.com/shorts/VsIZF_mcMWU |
-| 3.62 | 47,000 | @MotaToons07 (shorts) | Dhruva the pole star⭐ | Unclassified | https://www.youtube.com/shorts/WQznQkH9C-A |
-| 3.59 | 1,600,000 | @iip (videos) | Indians from 1967 talk about the future | Unclassified | https://www.youtube.com/watch?v=aFmwPiuElsE |
-| 3.54 | 600,000 | @iip (shorts) | He Ate a Stranger's Leftovers, Then Refused His Water | Unclassified | https://www.youtube.com/shorts/5ZoQeI_o-ts |
 
 ## 3. Best videos of each channel by views
 
@@ -158,6 +160,36 @@ A video at 10x got ten times its channel's usual views. This is the list to lear
 | 29,000 | 2.15 | The Curse That Began the Mahabharat / Mahabharat – Episode 01 |
 | 27,000 | 2.0 | The Extraordinary Story of India's Greatest River |
 | 15,000 | 1.11 | Indigo: The Bloody History of a Beautiful Blue |
+
+### FaithvsFact - shorts
+
+| Views | x usual | Title |
+|---|---|---|
+| 1,400,000 | 7.41 | Ravan Lost to Indra in the Battle |
+| 1,400,000 | 7.41 | How tall was Kumbhakaran? |
+| 1,200,000 | 6.35 | Ravan was not evil🔱 |
+| 1,200,000 | 6.35 | Calculating the size of Nandiji and Shivji is🔱 |
+| 1,200,000 | 6.35 | The Asura who almost became Immortal🔱 |
+| 1,100,000 | 5.82 | The Strongest Astra🔱 |
+| 941,000 | 4.98 | How Krishna lifted a whole mountain🔱 |
+| 850,000 | 4.5 | Why Krishna ran from the battle field |
+| 732,000 | 3.87 | Shree Hanuman neverrr used Gada in a Battle |
+| 687,000 | 3.63 | How Fast Was Hanuman ji Flying 🔱 |
+
+### FaithvsFact - videos
+
+| Views | x usual | Title |
+|---|---|---|
+| 1,600,000 | 7.66 | Why Didn't Parshuram Kill Ravan? |
+| 1,500,000 | 7.18 | The Original Ramayana Is TOO Brutal to Adapt |
+| 1,000,000 | 4.78 | The Original Ramayana Is TOO Brutal to Adapt |
+| 839,000 | 4.01 | The Original Mahabharat Is TOO Brutal to Adapt |
+| 586,000 | 2.8 | Why Didn't Hanuman Ji Kill Bali? |
+| 570,000 | 2.73 | How Valmiki Actually Described Ravan |
+| 485,000 | 2.32 | The Untold Valmiki's Ramayan |
+| 465,000 | 2.22 | When Indra Almost DEFEATED Ravan |
+| 437,000 | 2.09 | Kumbhkaran Wounded Hanuman ji. Then This Happened |
+| 434,000 | 2.08 | What the Puranas Say About Kalki's Last Battle |
 
 ## 4. Hook formulas among the viral videos
 
