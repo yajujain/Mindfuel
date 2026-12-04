@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -86,6 +86,18 @@
    "status": "uploaded private 2026-12-04, sent for review",
    "youtube_id": "hgU3TSXjW20",
    "viral_pattern": "why-question with a number; a little-told character and one extreme act with a reversal"
+  },
+  {
+   "date": "2026-12-05",
+   "format": "short",
+   "style": "gilded",
+   "source": "Arabian Nights (Sinbad the Sailor, first voyage)",
+   "story": "Sinbad and the Island That Was a Whale",
+   "voice": "af_bella",
+   "title": "Sinbad Lit 1 Fire... Then the Island Woke Up",
+   "status": "uploaded private 2026-12-05, sent for review",
+   "youtube_id": "jEWUtrUrtnI",
+   "viral_pattern": "a person and one impossible act, then a sharp reversal; a number in the title"
   }
  ]
 }
