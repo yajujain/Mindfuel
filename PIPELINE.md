@@ -8,8 +8,9 @@ The owner is non-technical and reads on a phone. He reviews every video; nothing
 | Day | Format |
 |---|---|
 | Mon, Wed, Fri | Long video, 1920x1080, about 3 to 4 minutes (380 to 520 spoken words) |
-| Tue, Thu, Sat | Short, 1080x1920, 25 to 35 seconds (60 to 85 spoken words) |
-| Sun | nothing |
+| Tue, Thu, Sat, Sun | Short, 1080x1920, 25 to 35 seconds (60 to 85 spoken words) |
+
+The owner added Sunday on 2026-12-06: a video is made every day of the week.
 
 ## Choices that are fixed
 

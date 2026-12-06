@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -98,6 +98,18 @@
    "status": "uploaded private 2026-12-05, sent for review",
    "youtube_id": "jEWUtrUrtnI",
    "viral_pattern": "a person and one impossible act, then a sharp reversal; a number in the title"
+  },
+  {
+   "date": "2026-12-06",
+   "format": "short",
+   "style": "sunlit",
+   "source": "Mahabharata (Adi Parva, Drona tests the princes)",
+   "story": "Arjuna and the Bird's Eye",
+   "voice": "bm_fable",
+   "title": "Why Arjuna Saw Only 1 Eye",
+   "status": "uploaded private 2026-12-06, sent for review",
+   "youtube_id": "M4Z6hSueaHo",
+   "viral_pattern": "why-question with a number; one impossible act of focus, every prince fails and one succeeds"
   }
  ]
 }

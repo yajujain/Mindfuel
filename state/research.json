@@ -1,24 +1,15 @@
 {
- "at": 1796422497.1735644,
- "date": "2026-12-05",
+ "at": 1796533186.278282,
+ "date": "2026-12-06",
  "channels": [
-  {
-   "label": "@spiritualstoriees (shorts)",
-   "handle": "spiritualstoriees",
-   "name": "Spiritual Stories",
-   "tab": "shorts",
-   "n": 39,
-   "median": 34000,
-   "best": 826000
-  },
   {
    "label": "@MotaToons07 (shorts)",
    "handle": "MotaToons07",
    "name": "MotaToons",
    "tab": "shorts",
-   "n": 41,
-   "median": 20000,
-   "best": 634000
+   "n": 43,
+   "median": 24000,
+   "best": 641000
   },
   {
    "label": "@MotaToons07 (videos)",
@@ -26,16 +17,16 @@
    "name": "MotaToons",
    "tab": "videos",
    "n": 6,
-   "median": 930,
-   "best": 7400
+   "median": 961,
+   "best": 7800
   },
   {
    "label": "@iip (shorts)",
    "handle": "iip",
    "name": "India in Pixels by Ashris",
    "tab": "shorts",
-   "n": 58,
-   "median": 169500,
+   "n": 59,
+   "median": 162000,
    "best": 4400000
   },
   {
@@ -52,17 +43,17 @@
    "handle": "theknowledgestream",
    "name": "The Knowledge Stream",
    "tab": "videos",
-   "n": 21,
-   "median": 15000,
-   "best": 958000
+   "n": 22,
+   "median": 14000,
+   "best": 961000
   },
   {
    "label": "@faithvsfact-en (shorts)",
    "handle": "faithvsfact-en",
    "name": "FaithvsFact",
    "tab": "shorts",
-   "n": 79,
-   "median": 189000,
+   "n": 80,
+   "median": 189500,
    "best": 1400000
   },
   {
@@ -70,8 +61,8 @@
    "handle": "faithvsfact-en",
    "name": "FaithvsFact",
    "tab": "videos",
-   "n": 39,
-   "median": 210000,
+   "n": 40,
+   "median": 200500,
    "best": 1600000
   },
   {
@@ -81,7 +72,7 @@
    "tab": "shorts",
    "n": 81,
    "median": 16000,
-   "best": 354000
+   "best": 355000
   },
   {
    "label": "@yugas-stories (videos)",
@@ -90,7 +81,7 @@
    "tab": "videos",
    "n": 29,
    "median": 1600,
-   "best": 461000
+   "best": 467000
   },
   {
    "label": "@indianmonk (shorts)",
@@ -115,9 +106,9 @@
    "handle": "mythunpacked",
    "name": "Myth Unpacked",
    "tab": "shorts",
-   "n": 11,
-   "median": 5900,
-   "best": 128000
+   "n": 12,
+   "median": 6950,
+   "best": 129000
   },
   {
    "label": "@mythunpacked (videos)",
@@ -125,8 +116,8 @@
    "name": "Myth Unpacked",
    "tab": "videos",
    "n": 4,
-   "median": 1553,
-   "best": 126000
+   "median": 1557,
+   "best": 127000
   },
   {
    "label": "@anukathasofficial (shorts)",
@@ -142,57 +133,66 @@
    "handle": "anukathasofficial",
    "name": "AnukathasOfficial",
    "tab": "videos",
-   "n": 12,
-   "median": 3200,
-   "best": 131000
+   "n": 13,
+   "median": 2100,
+   "best": 134000
   }
  ],
- "videos": 698,
+ "videos": 667,
  "top": [
   {
    "channel": "@yugas-stories (videos)",
    "title": "Lord Ram Followed Every Rule, Krishna Broke Them All. WHY?",
-   "views": 461000,
+   "views": 467000,
    "median": 1600,
-   "multiple": 288.12,
+   "multiple": 291.88,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=V9iEwBdAj2E"
   },
   {
    "channel": "@yugas-stories (videos)",
    "title": "Krishna's REAL Vishwaroop - Far More Terrifying Than TV Shows",
-   "views": 323000,
+   "views": 328000,
    "median": 1600,
-   "multiple": 201.88,
+   "multiple": 205.0,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=sccWnzucWhg"
   },
   {
    "channel": "@yugas-stories (videos)",
    "title": "Why Shiva Destroys What Vishnu Protects",
-   "views": 132000,
+   "views": 135000,
    "median": 1600,
-   "multiple": 82.5,
+   "multiple": 84.38,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=iEXh0uC8FhA"
   },
   {
    "channel": "@mythunpacked (videos)",
    "title": "Why Ravan Never Used Shiva\u2019s Sword Against Ram | Chandrahas Explained",
-   "views": 126000,
-   "median": 1553,
-   "multiple": 81.11,
+   "views": 127000,
+   "median": 1557,
+   "multiple": 81.54,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=CtpycvDWJBY"
   },
   {
    "channel": "@theknowledgestream (videos)",
    "title": "Garuda: The Bird Who Challenged the Gods",
-   "views": 958000,
-   "median": 15000,
-   "multiple": 63.87,
+   "views": 961000,
+   "median": 14000,
+   "multiple": 68.64,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=nokQ0NQ5rD0"
+  },
+  {
+   "channel": "@anukathasofficial (videos)",
+   "title": "Why Did Hanuman Break 4 Divine Egos in One Day? | Krishna Leela",
+   "views": 134000,
+   "median": 2100,
+   "multiple": 63.81,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=4J1xeNmFZDI"
   },
   {
    "channel": "@indianmonk (videos)",
@@ -211,24 +211,6 @@
    "multiple": 45.05,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=ILY3Q5AxPbc"
-  },
-  {
-   "channel": "@anukathasofficial (videos)",
-   "title": "Why Did Hanuman Break 4 Divine Egos in One Day? | Krishna Leela",
-   "views": 131000,
-   "median": 3200,
-   "multiple": 40.94,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=4J1xeNmFZDI"
-  },
-  {
-   "channel": "@MotaToons07 (shorts)",
-   "title": "He Starved for 48 Days\u2026 Then Gave Away His Food! \ud83d\ude33",
-   "views": 634000,
-   "median": 20000,
-   "multiple": 31.7,
-   "formula": "I Tried It",
-   "url": "https://www.youtube.com/shorts/-nCa_JG4bHI"
   },
   {
    "channel": "@indianmonk (videos)",
@@ -252,37 +234,37 @@
    "channel": "@iip (shorts)",
    "title": "The Mahabharata Begins With a Dog. It Ends With One Too.",
    "views": 4400000,
-   "median": 169500,
-   "multiple": 25.96,
+   "median": 162000,
+   "multiple": 27.16,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/JB8OOUeZ3ps"
   },
   {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "How Did One Dirty Cloth Change the Slowest Monk? \ud83e\uddd8",
-   "views": 826000,
-   "median": 34000,
-   "multiple": 24.29,
+   "channel": "@MotaToons07 (shorts)",
+   "title": "He Starved for 48 Days\u2026 Then Gave Away His Food! \ud83d\ude33",
+   "views": 641000,
+   "median": 24000,
+   "multiple": 26.71,
+   "formula": "I Tried It",
+   "url": "https://www.youtube.com/shorts/-nCa_JG4bHI"
+  },
+  {
+   "channel": "@theknowledgestream (videos)",
+   "title": "Why Is Ashwatthama Still Alive After Thousands of Years?",
+   "views": 344000,
+   "median": 14000,
+   "multiple": 24.57,
    "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/Zx5N8iVWCl4"
+   "url": "https://www.youtube.com/watch?v=-5Y3zS6otdE"
   },
   {
    "channel": "@yugas-stories (videos)",
    "title": "All 10 Avatars of Lord Vishnu in 10 minutes l Dashavatara",
-   "views": 38000,
+   "views": 39000,
    "median": 1600,
-   "multiple": 23.75,
+   "multiple": 24.38,
    "formula": "The Clock",
    "url": "https://www.youtube.com/watch?v=sJQHbd_UgaU"
-  },
-  {
-   "channel": "@MotaToons07 (shorts)",
-   "title": "The Sage Who Ran to Every God\u2026 But None Could Save Him!",
-   "views": 473000,
-   "median": 20000,
-   "multiple": 23.65,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/Kr8-H9Q7GDQ"
   },
   {
    "channel": "@indianmonk (videos)",
@@ -294,67 +276,40 @@
    "url": "https://www.youtube.com/watch?v=WKa11G1Jpfs"
   },
   {
-   "channel": "@theknowledgestream (videos)",
-   "title": "Why Is Ashwatthama Still Alive After Thousands of Years?",
-   "views": 343000,
-   "median": 15000,
-   "multiple": 22.87,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=-5Y3zS6otdE"
-  },
-  {
    "channel": "@yugas-stories (shorts)",
    "title": "Why is Brahma-hatya the Greatest Sin",
-   "views": 354000,
+   "views": 355000,
    "median": 16000,
-   "multiple": 22.12,
+   "multiple": 22.19,
    "formula": "The Question",
    "url": "https://www.youtube.com/shorts/b1eHXYciwu8"
   },
   {
-   "channel": "@mythunpacked (shorts)",
-   "title": "Even Shiva Couldn't Escape Her\u2026 The Untold Story of the 10 Mahavidyas (Part-01)",
-   "views": 128000,
-   "median": 5900,
-   "multiple": 21.69,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/HPihGH7HGUs"
-  },
-  {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "She Begged the Buddha for Her Baby",
-   "views": 734000,
-   "median": 34000,
-   "multiple": 21.59,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/6ln-Jheqzks"
-  },
-  {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "He Spent 14 Years Learning to Walk on Water. His Brother Did It in 1 Minute \ud83c\udf0a",
-   "views": 704000,
-   "median": 34000,
-   "multiple": 20.71,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/eMG_WKfq06M"
-  },
-  {
    "channel": "@yugas-stories (videos)",
    "title": "TV Hanuman vs REAL Hanuman: What Does Hindu Scripture Actually Say?",
-   "views": 32000,
+   "views": 33000,
    "median": 1600,
-   "multiple": 20.0,
+   "multiple": 20.62,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=XTERsfyLKTQ"
   },
   {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "Why the Buddha Refused to Forgive Him \ud83e\ude94",
-   "views": 629000,
-   "median": 34000,
-   "multiple": 18.5,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/wygxbDkvwOA"
+   "channel": "@MotaToons07 (shorts)",
+   "title": "The Sage Who Ran to Every God\u2026 But None Could Save Him!",
+   "views": 490000,
+   "median": 24000,
+   "multiple": 20.42,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/Kr8-H9Q7GDQ"
+  },
+  {
+   "channel": "@mythunpacked (shorts)",
+   "title": "Even Shiva Couldn't Escape Her\u2026 The Untold Story of the 10 Mahavidyas (Part-01)",
+   "views": 129000,
+   "median": 6950,
+   "multiple": 18.56,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/HPihGH7HGUs"
   },
   {
    "channel": "@indianmonk (videos)",
@@ -364,6 +319,24 @@
    "multiple": 17.58,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=0DLWW-_VN9Y"
+  },
+  {
+   "channel": "@anukathasofficial (videos)",
+   "title": "Are the 7 Immortals Still Among Us? KALKI'S Secret Army",
+   "views": 34000,
+   "median": 2100,
+   "multiple": 16.19,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=eDkwY49z1Z0"
+  },
+  {
+   "channel": "@anukathasofficial (videos)",
+   "title": "Only Rama and Shiva Have This Power | Beyond Brahmastra",
+   "views": 34000,
+   "median": 2100,
+   "multiple": 16.19,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=GMaAAIH1Vw0"
   },
   {
    "channel": "@indianmonk (videos)",
@@ -384,20 +357,11 @@
    "url": "https://www.youtube.com/watch?v=PgUMw636Hsc"
   },
   {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "A Killer With 999 Fingers Chased Buddha\u2026 Buddha Kept Walking",
-   "views": 506000,
-   "median": 34000,
-   "multiple": 14.88,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/inMnBGvxihc"
-  },
-  {
    "channel": "@theknowledgestream (videos)",
    "title": "What Makes Hanuman Unlike Anyone Else?",
-   "views": 203000,
-   "median": 15000,
-   "multiple": 13.53,
+   "views": 204000,
+   "median": 14000,
+   "multiple": 14.57,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=txrFsZEy3og"
   },
@@ -409,6 +373,15 @@
    "multiple": 13.31,
    "formula": "The Question",
    "url": "https://www.youtube.com/shorts/riRRFgN1o5E"
+  },
+  {
+   "channel": "@theknowledgestream (videos)",
+   "title": "Why Does Everyone Fear Shani Dev?",
+   "views": 186000,
+   "median": 14000,
+   "multiple": 13.29,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=0emcDAwQmyM"
   },
   {
    "channel": "@indianmonk (videos)",
@@ -447,31 +420,22 @@
    "url": "https://www.youtube.com/watch?v=c4RN55MekaU"
   },
   {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "Why Did a Promise Almost Kill This Cobra? \ud83d\udc0d",
-   "views": 403000,
-   "median": 34000,
-   "multiple": 11.85,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/qrz1EoWahn8"
+   "channel": "@iip (shorts)",
+   "title": "Indra Waited 101 Years To Know The Self",
+   "views": 1900000,
+   "median": 162000,
+   "multiple": 11.73,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/MS_koTFXgRU"
   },
   {
    "channel": "@MotaToons07 (shorts)",
    "title": "The Sage Who Drank the Entire Ocean!",
-   "views": 237000,
-   "median": 20000,
-   "multiple": 11.85,
+   "views": 270000,
+   "median": 24000,
+   "multiple": 11.25,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/shorts/dJS1RQ33AFM"
-  },
-  {
-   "channel": "@iip (shorts)",
-   "title": "Indra Waited 101 Years To Know The Self",
-   "views": 1900000,
-   "median": 169500,
-   "multiple": 11.21,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/MS_koTFXgRU"
   },
   {
    "channel": "@indianmonk (videos)",
@@ -501,15 +465,6 @@
    "url": "https://www.youtube.com/watch?v=Gcmzxeag7M8"
   },
   {
-   "channel": "@theknowledgestream (videos)",
-   "title": "Why Does Everyone Fear Shani Dev?",
-   "views": 161000,
-   "median": 15000,
-   "multiple": 10.73,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=0emcDAwQmyM"
-  },
-  {
    "channel": "@yugas-stories (shorts)",
    "title": "He kicked Vishnu in Chest\ud83d\udc40",
    "views": 171000,
@@ -528,33 +483,6 @@
    "url": "https://www.youtube.com/shorts/QHFu0Hk9AYA"
   },
   {
-   "channel": "@anukathasofficial (videos)",
-   "title": "Only Rama and Shiva Have This Power | Beyond Brahmastra",
-   "views": 34000,
-   "median": 3200,
-   "multiple": 10.62,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=GMaAAIH1Vw0"
-  },
-  {
-   "channel": "@anukathasofficial (videos)",
-   "title": "Are the 7 Immortals Still Among Us? KALKI'S Secret Army",
-   "views": 33000,
-   "median": 3200,
-   "multiple": 10.31,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=eDkwY49z1Z0"
-  },
-  {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "He Threw His Own Son Into a Fire. The Boy Smiled \ud83d\udd25",
-   "views": 342000,
-   "median": 34000,
-   "multiple": 10.06,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/shorts/JuekUgVMqZE"
-  },
-  {
    "channel": "@indianmonk (videos)",
    "title": "Dashavatar & Darwin's Theory Of Evolution",
    "views": 851000,
@@ -562,15 +490,6 @@
    "multiple": 9.35,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=uyhM1cXJjRQ"
-  },
-  {
-   "channel": "@spiritualstoriees (shorts)",
-   "title": "Why Is He Smiling Between Two Tigers? \ud83d\udc2f",
-   "views": 303000,
-   "median": 34000,
-   "multiple": 8.91,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/shorts/DL-r0soM3MI"
   },
   {
    "channel": "@yugas-stories (videos)",
@@ -598,6 +517,78 @@
    "multiple": 8.29,
    "formula": "The Question",
    "url": "https://www.youtube.com/shorts/BBFizD7J4MI"
+  },
+  {
+   "channel": "@MotaToons07 (videos)",
+   "title": "The Sage Who Kicked Lord Vishnu in the Chest",
+   "views": 7800,
+   "median": 961,
+   "multiple": 8.12,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=tjY-fKLN3vo"
+  },
+  {
+   "channel": "@MotaToons07 (videos)",
+   "title": "Why Lord Shiva Turned a King Into a Woman | Story of Ila",
+   "views": 7800,
+   "median": 961,
+   "multiple": 8.12,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=7Y4NroQT9uY"
+  },
+  {
+   "channel": "@anukathasofficial (videos)",
+   "title": "Untold Balarama Story | Why Did Lakshmana Choose Death and Did Vyasa Know?",
+   "views": 17000,
+   "median": 2100,
+   "multiple": 8.1,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=CKWwYqjSgus"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "Strange Similarities Between Hindu And Greek Mythology",
+   "views": 735000,
+   "median": 91000,
+   "multiple": 8.08,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=zODsuoCsjpI"
+  },
+  {
+   "channel": "@faithvsfact-en (videos)",
+   "title": "Why Didn't Parshuram Kill Ravan?",
+   "views": 1600000,
+   "median": 200500,
+   "multiple": 7.98,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=7GQ7L2ISORQ"
+  },
+  {
+   "channel": "@yugas-stories (shorts)",
+   "title": "Shukaracharya - Guru of Rakshas",
+   "views": 127000,
+   "median": 16000,
+   "multiple": 7.94,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/shorts/sbxpvMaE6fg"
+  },
+  {
+   "channel": "@yugas-stories (shorts)",
+   "title": "What happens after death?",
+   "views": 126000,
+   "median": 16000,
+   "multiple": 7.88,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/shorts/2BY0kyFWomk"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "Surya Siddhanta, 2 Million Years old Book on Astronomy",
+   "views": 692000,
+   "median": 91000,
+   "multiple": 7.6,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=Bm3Oixy4YMs"
   }
  ],
  "formulas": {
