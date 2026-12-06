@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -110,6 +110,18 @@
    "status": "uploaded private 2026-12-06, sent for review",
    "youtube_id": "M4Z6hSueaHo",
    "viral_pattern": "why-question with a number; one impossible act of focus, every prince fails and one succeeds"
+  },
+  {
+   "date": "2026-12-07",
+   "format": "long",
+   "style": "lightbox",
+   "source": "Folk tale, Europe (Stone Soup; first printed in France, 1720)",
+   "story": "Stone Soup",
+   "voice": "af_bella",
+   "title": "How 1 Stone Fed an Entire Hungry Village",
+   "status": "uploaded private 2026-12-07, sent for review",
+   "youtube_id": "30i62B9zgHs",
+   "viral_pattern": "a person and one impossible act with a number in the title; a sharp reversal (every door shut, then the whole village shares)"
   }
  ]
 }
