@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -122,6 +122,18 @@
    "status": "uploaded private 2026-12-07, sent for review",
    "youtube_id": "30i62B9zgHs",
    "viral_pattern": "a person and one impossible act with a number in the title; a sharp reversal (every door shut, then the whole village shares)"
+  },
+  {
+   "date": "2026-12-08",
+   "format": "short",
+   "style": "ukiyoe",
+   "source": "Panchatantra (Book 1, the tortoise and the geese)",
+   "story": "The Tortoise and the Geese",
+   "voice": "bm_fable",
+   "title": "The Tortoise Who Flew, Then Said 1 Word",
+   "status": "uploaded private 2026-12-08, sent for review",
+   "youtube_id": "_9kj9ZcBNaM",
+   "viral_pattern": "a creature and one impossible act with a number in the title; a sharp reversal (he flies above the clouds, one word brings him down)"
   }
  ]
 }
