@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -146,6 +146,18 @@
    "status": "uploaded private 2026-12-09, sent for review",
    "youtube_id": "je2DsTzaUVo",
    "viral_pattern": "why-question title; a little-known character, one impossible act (flying at the sun) and a sharp reversal (the burnt wings grow back)"
+  },
+  {
+   "date": "2026-12-10",
+   "format": "short",
+   "style": "lightbox",
+   "source": "Real life (Jadav Payeng, Molai forest, Assam, India)",
+   "story": "The Forest Man",
+   "voice": "bm_fable",
+   "title": "He Planted Trees for 40 Years... Then Tigers Came",
+   "status": "uploaded private 2026-12-10, sent for review",
+   "youtube_id": "wzjnykvu3S8",
+   "viral_pattern": "an extreme then a reversal with a number in the title (forty years of planting, then tigers move in); one person and one impossible act"
   }
  ]
 }
