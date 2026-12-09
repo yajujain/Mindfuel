@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -134,6 +134,18 @@
    "status": "uploaded private 2026-12-08, sent for review",
    "youtube_id": "_9kj9ZcBNaM",
    "viral_pattern": "a creature and one impossible act with a number in the title; a sharp reversal (he flies above the clouds, one word brings him down)"
+  },
+  {
+   "date": "2026-12-09",
+   "format": "long",
+   "style": "lightbox",
+   "source": "Ramayana (Kishkindha Kanda, Sampati meets the vanaras)",
+   "story": "Sampati, the Vulture With No Wings",
+   "voice": "af_bella",
+   "title": "Why a Vulture With No Wings Found Sita",
+   "status": "uploaded private 2026-12-09, sent for review",
+   "youtube_id": "je2DsTzaUVo",
+   "viral_pattern": "why-question title; a little-known character, one impossible act (flying at the sun) and a sharp reversal (the burnt wings grow back)"
   }
  ]
 }
