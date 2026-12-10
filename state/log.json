@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -158,6 +158,18 @@
    "status": "uploaded private 2026-12-10, sent for review",
    "youtube_id": "wzjnykvu3S8",
    "viral_pattern": "an extreme then a reversal with a number in the title (forty years of planting, then tigers move in); one person and one impossible act"
+  },
+  {
+   "date": "2026-12-11",
+   "format": "long",
+   "style": "sunlit",
+   "source": "Mahabharata (Ashvamedhika Parva, the mongoose at Yudhishthira's horse sacrifice)",
+   "story": "The Half-Golden Mongoose",
+   "voice": "af_bella",
+   "title": "Why 1 Handful of Flour Beat a King's Greatest Gift",
+   "status": "uploaded private 2026-12-11, sent for review",
+   "youtube_id": "T1UVNqI3xus",
+   "viral_pattern": "why-question title with a number; a little-known character, one impossible thing (a mongoose half turned to gold) and a sharp reversal (a king's gold loses to a poor family's last meal)"
   }
  ]
 }
