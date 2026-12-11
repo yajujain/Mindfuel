@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -170,6 +170,18 @@
    "status": "uploaded private 2026-12-11, sent for review",
    "youtube_id": "T1UVNqI3xus",
    "viral_pattern": "why-question title with a number; a little-known character, one impossible thing (a mongoose half turned to gold) and a sharp reversal (a king's gold loses to a poor family's last meal)"
+  },
+  {
+   "date": "2026-12-12",
+   "format": "short",
+   "style": "gilded",
+   "source": "Arabian Nights (The Ruined Man Who Became Rich Again Through a Dream, nights 351-352)",
+   "story": "The Dream of Cairo",
+   "voice": "bm_fable",
+   "title": "He Was Jailed for 1 Dream... It Made Him Rich",
+   "status": "uploaded private 2026-12-12, sent for review",
+   "youtube_id": "g5xkm4dAHOs",
+   "viral_pattern": "an extreme then a reversal with a number in the title (jailed for following one dream, and the jailer's laugh makes him rich); a question hook"
   }
  ]
 }
