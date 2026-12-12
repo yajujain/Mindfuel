@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -182,6 +182,18 @@
    "status": "uploaded private 2026-12-12, sent for review",
    "youtube_id": "g5xkm4dAHOs",
    "viral_pattern": "an extreme then a reversal with a number in the title (jailed for following one dream, and the jailer's laugh makes him rich); a question hook"
+  },
+  {
+   "date": "2026-12-13",
+   "format": "short",
+   "style": "ukiyoe",
+   "source": "Folk tale, Africa (Anansi tale of the Akan people, Ghana; printed in Barker and Sinclair, West African Folk-Tales, 1917)",
+   "story": "Anansi and the Pot of Wisdom",
+   "voice": "af_bella",
+   "title": "The Spider Who Hid All the World's Wisdom in 1 Pot",
+   "status": "uploaded private 2026-12-13, sent for review",
+   "youtube_id": "CAkHX8L5YRA",
+   "viral_pattern": "a creature and one impossible act with a number in the title (all the world's wisdom in one pot); a question hook and a sharp reversal (a child outsmarts the keeper of all wisdom)"
   }
  ]
 }
