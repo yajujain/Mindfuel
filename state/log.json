@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -194,6 +194,18 @@
    "status": "uploaded private 2026-12-13, sent for review",
    "youtube_id": "CAkHX8L5YRA",
    "viral_pattern": "a creature and one impossible act with a number in the title (all the world's wisdom in one pot); a question hook and a sharp reversal (a child outsmarts the keeper of all wisdom)"
+  },
+  {
+   "date": "2026-12-14",
+   "format": "long",
+   "style": "sunlit",
+   "source": "Bhagavata Purana (Canto 4, chapters 8, 9 and 12: Dhruva), checked against the Vishnu Purana (Book 1, chapters 11 and 12)",
+   "story": "Dhruva, the Boy Who Became the Pole Star",
+   "voice": "bm_fable",
+   "title": "Why a 5-Year-Old Boy Became the North Star",
+   "status": "uploaded private 2026-12-14, sent for review",
+   "youtube_id": "QaK71qE1I_Y",
+   "viral_pattern": "why-question title with a number; one person and one impossible act (a five-year-old stands on one leg until the gods cannot breathe) and a sharp reversal (he goes to ask for a throne and is given the one fixed place in the sky)"
   }
  ]
 }
