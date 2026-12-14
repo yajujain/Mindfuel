@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -206,6 +206,18 @@
    "status": "uploaded private 2026-12-14, sent for review",
    "youtube_id": "QaK71qE1I_Y",
    "viral_pattern": "why-question title with a number; one person and one impossible act (a five-year-old stands on one leg until the gods cannot breathe) and a sharp reversal (he goes to ask for a throne and is given the one fixed place in the sky)"
+  },
+  {
+   "date": "2026-12-15",
+   "format": "short",
+   "style": "lightbox",
+   "source": "Real life (Károly Takács, Hungary; Olympic gold in London 1948 and Helsinki 1952), checked against Olympics.com, Olympedia and the International Paralympic Committee",
+   "story": "The Shooter Who Won Gold With His Other Hand",
+   "voice": "af_bella",
+   "title": "He Lost His Shooting Hand... Then Won 2 Olympic Golds",
+   "status": "uploaded private 2026-12-15, sent for review",
+   "youtube_id": "uD9zUFv5KFw",
+   "viral_pattern": "an extreme then a reversal with a number in the title (he loses the hand he shoots with, then wins two Olympic golds with the other); a question hook; one person and one impossible act"
   }
  ]
 }
