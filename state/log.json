@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -218,6 +218,18 @@
    "status": "uploaded private 2026-12-15, sent for review",
    "youtube_id": "uD9zUFv5KFw",
    "viral_pattern": "an extreme then a reversal with a number in the title (he loses the hand he shoots with, then wins two Olympic golds with the other); a question hook; one person and one impossible act"
+  },
+  {
+   "date": "2026-12-16",
+   "format": "long",
+   "style": "lightbox",
+   "source": "Ramayana (Kishkindha Kanda 65-67: Jambavan reminds Hanuman; Uttara Kanda 35-36: the childhood and the sages' curse)",
+   "story": "Hanuman Forgets His Strength, and Jambavan Reminds Him",
+   "voice": "bm_fable",
+   "title": "Why Did Hanuman Forget He Could Fly?",
+   "status": "uploaded private 2026-12-16, sent for review",
+   "youtube_id": "8To1Z6PIsvc",
+   "viral_pattern": "why-question title about Hanuman (the question formula leads the reference list); one impossible act (a child leaps at the sun) and a sharp reversal (the strongest of them sits silent because a curse made him forget, until a friend reminds him)"
   }
  ]
 }
