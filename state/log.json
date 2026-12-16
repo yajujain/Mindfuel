@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -230,6 +230,18 @@
    "status": "uploaded private 2026-12-16, sent for review",
    "youtube_id": "8To1Z6PIsvc",
    "viral_pattern": "why-question title about Hanuman (the question formula leads the reference list); one impossible act (a child leaps at the sun) and a sharp reversal (the strongest of them sits silent because a curse made him forget, until a friend reminds him)"
+  },
+  {
+   "date": "2026-12-17",
+   "format": "short",
+   "style": "ukiyoe",
+   "source": "Panchatantra (Book 4, Labdhapranasha: the monkey and the crocodile)",
+   "story": "The Monkey and the Crocodile",
+   "voice": "af_bella",
+   "title": "The Monkey Who Outsmarted a Crocodile in 1 Sentence",
+   "status": "uploaded private 2026-12-17, sent for review",
+   "youtube_id": "5K8cRjjCztk",
+   "viral_pattern": "a creature and one impossible act with a number in the title (trapped on a crocodile's back, one sentence saves him); a why-question hook and a sharp reversal (the strong one is fooled by the calm one)"
   }
  ]
 }
