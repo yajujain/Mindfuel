@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -242,6 +242,18 @@
    "status": "uploaded private 2026-12-17, sent for review",
    "youtube_id": "5K8cRjjCztk",
    "viral_pattern": "a creature and one impossible act with a number in the title (trapped on a crocodile's back, one sentence saves him); a why-question hook and a sharp reversal (the strong one is fooled by the calm one)"
+  },
+  {
+   "date": "2026-12-18",
+   "format": "long",
+   "style": "sunlit",
+   "source": "Mahabharata (Mahaprasthanika Parva, book 17: Yudhishthira, Indra and the dog), checked against the Ganguli translation (section 3) and the summary of the parva on Wikipedia",
+   "story": "Yudhishthira and the Dog",
+   "voice": "bm_fable",
+   "title": "Why a King Chose 1 Stray Dog Over Heaven",
+   "status": "uploaded private 2026-12-18, sent for review",
+   "youtube_id": "M5VwZcxRh3w",
+   "viral_pattern": "why-question title with a number; one person and one impossible act (a king refuses heaven itself for a stray dog) and a sharp reversal (the dog is the god Dharma, his own father, testing him)"
   }
  ]
 }
