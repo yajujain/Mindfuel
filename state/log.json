@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -254,6 +254,18 @@
    "status": "uploaded private 2026-12-18, sent for review",
    "youtube_id": "M5VwZcxRh3w",
    "viral_pattern": "why-question title with a number; one person and one impossible act (a king refuses heaven itself for a stray dog) and a sharp reversal (the dog is the god Dharma, his own father, testing him)"
+  },
+  {
+   "date": "2026-12-19",
+   "format": "short",
+   "style": "gilded",
+   "source": "Arabian Nights (Sinbad the Sailor, second voyage: the roc and the valley of diamonds), checked against the Lang and Burton tellings and the summary on Wikipedia",
+   "story": "Sinbad and the Roc",
+   "voice": "af_bella",
+   "title": "Sinbad Found 1 Giant Egg... Then the Bird Came Home",
+   "status": "uploaded private 2026-12-19, sent for review",
+   "youtube_id": "d2y6um0QoVc",
+   "viral_pattern": "a person and one impossible act with a number in the title (a man ties himself to the leg of a bird that could lift an elephant); a why-question hook and a sharp reversal (the thing he fears carries him to a valley of diamonds)"
   }
  ]
 }
