@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -266,6 +266,18 @@
    "status": "uploaded private 2026-12-19, sent for review",
    "youtube_id": "d2y6um0QoVc",
    "viral_pattern": "a person and one impossible act with a number in the title (a man ties himself to the leg of a bird that could lift an elephant); a why-question hook and a sharp reversal (the thing he fears carries him to a valley of diamonds)"
+  },
+  {
+   "date": "2026-12-20",
+   "format": "short",
+   "style": "lightbox",
+   "source": "Folk tale, Middle East (Nasreddin Hodja tale from Turkey, \"Eat, my coat, eat\", tale type ATU 1558), checked against D. L. Ashliman's retelling (University of Pittsburgh) and a second telling (DLTK, Mulla Nasruddin's Fables)",
+   "story": "Nasruddin and the Coat That Was Invited",
+   "voice": "bm_fable",
+   "title": "Why a Wise Man Fed His Dinner to 1 Coat",
+   "status": "uploaded private 2026-12-20, sent for review",
+   "youtube_id": "-teMefcofy8",
+   "viral_pattern": "why-title with a number; one person and one impossible act (a guest feeds his soup to his coat) and a sharp reversal (ignored in work clothes, bowed to in a fine coat); a question hook"
   }
  ]
 }
