@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -278,6 +278,18 @@
    "status": "uploaded private 2026-12-20, sent for review",
    "youtube_id": "-teMefcofy8",
    "viral_pattern": "why-title with a number; one person and one impossible act (a guest feeds his soup to his coat) and a sharp reversal (ignored in work clothes, bowed to in a fine coat); a question hook"
+  },
+  {
+   "date": "2026-12-21",
+   "format": "long",
+   "style": "sunlit",
+   "source": "Bhagavata Purana (Canto 10, chapters 24 and 25: Krishna lifts Govardhana hill), checked against the Vishnu Purana (Wilson, Book 5, chapter 11; chapter 12 for Indra coming down to Krishna)",
+   "story": "Krishna Lifts Govardhana Hill",
+   "voice": "af_bella",
+   "title": "Why Did Krishna Lift a Mountain for 7 Days?",
+   "status": "uploaded private 2026-12-21, sent for review",
+   "youtube_id": "zn2nWJ-k4sM",
+   "viral_pattern": "why-question title with a number (the question formula leads the reference list); one person and one impossible act (a boy of seven holds a mountain on one hand for seven days) and a sharp reversal (the king of heaven who sent the storm bows to the child)"
   }
  ]
 }
