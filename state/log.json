@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -290,6 +290,18 @@
    "status": "uploaded private 2026-12-21, sent for review",
    "youtube_id": "zn2nWJ-k4sM",
    "viral_pattern": "why-question title with a number (the question formula leads the reference list); one person and one impossible act (a boy of seven holds a mountain on one hand for seven days) and a sharp reversal (the king of heaven who sent the storm bows to the child)"
+  },
+  {
+   "date": "2026-12-22",
+   "format": "short",
+   "style": "lightbox",
+   "source": "Real life (Nek Chand and the Rock Garden of Chandigarh, India; built in secret from 1957, found in 1975), checked against Wikipedia (Nek Chand; Rock Garden of Chandigarh), the PTI obituary in Business Standard (12 June 2015) and Atlas Obscura in Slate (2014)",
+   "story": "The Secret Kingdom of Nek Chand",
+   "voice": "bm_fable",
+   "title": "He Hid a Kingdom of Statues for 18 Years",
+   "status": "uploaded private 2026-12-22, sent for review",
+   "youtube_id": "_AdFG66B4Ow",
+   "viral_pattern": "a person and one impossible act with a number in the title (a road inspector hides a kingdom of statues for eighteen years); a question hook and a sharp reversal (the officials who came to tear it down end up giving him fifty workers)"
   }
  ]
 }
