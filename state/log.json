@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -302,6 +302,18 @@
    "status": "uploaded private 2026-12-22, sent for review",
    "youtube_id": "_AdFG66B4Ow",
    "viral_pattern": "a person and one impossible act with a number in the title (a road inspector hides a kingdom of statues for eighteen years); a question hook and a sharp reversal (the officials who came to tear it down end up giving him fifty workers)"
+  },
+  {
+   "date": "2026-12-23",
+   "format": "long",
+   "style": "lightbox",
+   "source": "Ramayana tradition (the squirrel and the bridge to Lanka; told in the Telugu Ranganatha Ramayanamu, 13th century, and later tellings; not in Valmiki), checked against Wikipedia (Ranganatha Ramayanamu), Laura Simms's retelling on storynet.org and the excerpt from Epic Tales of Wisdom on Scroll.in",
+   "story": "The Squirrel and Rama's Bridge",
+   "voice": "af_bella",
+   "title": "Why Did Rama Give a Squirrel 3 Stripes?",
+   "status": "made 2026-12-23 and sent for review; NOT uploaded: Zapier's YouTube upload returned 429 (Too Many Requests) five times over 20 minutes, so no private draft exists",
+   "youtube_id": "",
+   "viral_pattern": "why-question title with a number (the question formula leads the reference list); a little-known character and a sharp reversal (a whole army laughs at a squirrel carrying sand, then bows when Rama thanks her)"
   }
  ]
 }
