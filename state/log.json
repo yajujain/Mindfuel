@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -314,6 +314,18 @@
    "status": "made 2026-12-23 and sent for review; NOT uploaded: Zapier's YouTube upload returned 429 (Too Many Requests) five times over 20 minutes, so no private draft exists",
    "youtube_id": "",
    "viral_pattern": "why-question title with a number (the question formula leads the reference list); a little-known character and a sharp reversal (a whole army laughs at a squirrel carrying sand, then bows when Rama thanks her)"
+  },
+  {
+   "date": "2026-12-24",
+   "format": "short",
+   "style": "ukiyoe",
+   "source": "Panchatantra (Book 2, Mitra-samprapti: the dove king Chitragriva, the hunter's net and the mouse Hiranyaka), checked against two retellings (culturalindia.net, Unity is Strength; englishliterature.info, The Birds and the Mouse)",
+   "story": "The Doves and the Hunter's Net",
+   "voice": "bm_fable",
+   "title": "Why a Hunter's Net Flew Away With 1 Word",
+   "status": "made 2026-12-24 and sent for review; NOT uploaded: Zapier's YouTube upload was throttled three times over 15 minutes (second day running), so no private draft exists",
+   "youtube_id": "",
+   "viral_pattern": "why-title with a number (the question formula leads the reference list); one impossible act (a trapped flock flies away with the hunter's net) and a sharp reversal (the hunter who caught them all goes home with nothing); a question hook"
   }
  ]
 }
