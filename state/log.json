@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -326,6 +326,18 @@
    "status": "made 2026-12-24 and sent for review; NOT uploaded: Zapier's YouTube upload was throttled three times over 15 minutes (second day running), so no private draft exists",
    "youtube_id": "",
    "viral_pattern": "why-title with a number (the question formula leads the reference list); one impossible act (a trapped flock flies away with the hunter's net) and a sharp reversal (the hunter who caught them all goes home with nothing); a question hook"
+  },
+  {
+   "date": "2026-12-25",
+   "format": "long",
+   "style": "lightbox",
+   "source": "Folk tale, the Americas (Mexico: the legend of Pepita and the poinsettia, Flor de Nochebuena), checked against The Old Farmer's Almanac, Espace pour la vie (Montreal), Mexico News Daily and TIME (Made by History, 2024)",
+   "story": "The Legend of the Poinsettia",
+   "voice": "af_bella",
+   "title": "How 1 Handful of Weeds Became the Flower of Christmas",
+   "status": "made 2026-12-25 and sent for review; NOT uploaded: Zapier's YouTube upload returned 429 (Too Many Requests) five times over 12 minutes (third day running), so no private draft exists",
+   "youtube_id": "",
+   "viral_pattern": "how-title with a number; one impossible act (roadside weeds turn into red flowers) and a sharp reversal (the whispers stop); a Christmas Day special"
   }
  ]
 }
