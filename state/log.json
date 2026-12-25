@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -211,7 +211,7 @@
    "date": "2026-12-15",
    "format": "short",
    "style": "lightbox",
-   "source": "Real life (Károly Takács, Hungary; Olympic gold in London 1948 and Helsinki 1952), checked against Olympics.com, Olympedia and the International Paralympic Committee",
+   "source": "Real life (K\u00e1roly Tak\u00e1cs, Hungary; Olympic gold in London 1948 and Helsinki 1952), checked against Olympics.com, Olympedia and the International Paralympic Committee",
    "story": "The Shooter Who Won Gold With His Other Hand",
    "voice": "af_bella",
    "title": "He Lost His Shooting Hand... Then Won 2 Olympic Golds",
@@ -338,6 +338,18 @@
    "status": "made 2026-12-25 and sent for review; NOT uploaded: Zapier's YouTube upload returned 429 (Too Many Requests) five times over 12 minutes (third day running), so no private draft exists",
    "youtube_id": "",
    "viral_pattern": "how-title with a number; one impossible act (roadside weeds turn into red flowers) and a sharp reversal (the whispers stop); a Christmas Day special"
+  },
+  {
+   "date": "2026-12-26",
+   "format": "short",
+   "style": "gilded",
+   "source": "Arabian Nights (The Story of Ali Cogia, Merchant of Baghdad; a tale added by Antoine Galland), checked against Andrew Lang's telling (sacred-texts.com) and a second English telling (americanliterature.com)",
+   "story": "Ali Cogia and the Jar of Olives",
+   "voice": "bm_fable",
+   "title": "How Did a Child Catch a Thief With 1 Olive?",
+   "status": "made 2026-12-26 and sent for review; NOT uploaded: Zapier's YouTube upload returned 429 (Too Many Requests) three times over 5 minutes (fourth day running), so no private draft exists",
+   "youtube_id": "",
+   "viral_pattern": "question title with a number (the question formula leads the reference list); a little-known tale, one impossible act (a child solves a case with one olive) and a sharp reversal (the judge believed the thief, the boy did not)"
   }
  ]
 }
