@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -350,6 +350,18 @@
    "status": "made 2026-12-26 and sent for review; NOT uploaded: Zapier's YouTube upload returned 429 (Too Many Requests) three times over 5 minutes (fourth day running), so no private draft exists",
    "youtube_id": "",
    "viral_pattern": "question title with a number (the question formula leads the reference list); a little-known tale, one impossible act (a child solves a case with one olive) and a sharp reversal (the judge believed the thief, the boy did not)"
+  },
+  {
+   "date": "2026-12-28",
+   "format": "long",
+   "style": "sunlit",
+   "source": "Mahabharata (Vana Parva, Pativrata-mahatmya: Savitri and Satyavan), checked against the Ganguli translation (sections 291 to 296 on sacred-texts.com, ibiblio and wisdomlib) and the summary on Wikipedia (Savitri and Satyavan)",
+   "story": "Savitri and Satyavan",
+   "voice": "af_bella",
+   "title": "Why Did the God of Death Give 1 Life Back?",
+   "status": "made 2026-12-28 and sent for review; NOT uploaded: Zapier's YouTube upload returned 429 (Too Many Requests) four times over 14 minutes (the channel check and API reads worked; no upload has gone through since 2026-12-22), so no private draft exists",
+   "youtube_id": "",
+   "viral_pattern": "why-question title with a number (the question formula leads the reference list); a person and an impossible act (a princess follows the god of death) and a sharp reversal (his own fourth gift obliges him to give the life back)"
   }
  ]
 }
