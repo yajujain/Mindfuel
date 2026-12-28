@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -362,6 +362,18 @@
    "status": "made 2026-12-28 and sent for review; NOT uploaded: Zapier's YouTube upload returned 429 (Too Many Requests) four times over 14 minutes (the channel check and API reads worked; no upload has gone through since 2026-12-22), so no private draft exists",
    "youtube_id": "",
    "viral_pattern": "why-question title with a number (the question formula leads the reference list); a person and an impossible act (a princess follows the god of death) and a sharp reversal (his own fourth gift obliges him to give the life back)"
+  },
+  {
+   "date": "2026-12-29",
+   "format": "short",
+   "style": "lightbox",
+   "source": "Real life (Cliff Young, Beech Forest, Victoria, Australia; winner of the first Westfield Sydney to Melbourne Ultramarathon, 1983, aged 61), checked against Wikipedia (Cliff Young, athlete), Adventure Journal (2021) and Today I Found Out (2011)",
+   "story": "The Farmer Who Kept Shuffling",
+   "voice": "bm_fable",
+   "title": "How Did a 61-Year-Old Farmer Win an 875 km Race?",
+   "status": "made 2026-12-29 and sent for review; NOT uploaded: Zapier's YouTube upload returned 429 (Too Many Requests) three times over 6 minutes (the channel check worked; no upload has gone through since 2026-12-22), so no private draft exists",
+   "youtube_id": "",
+   "viral_pattern": "question title with two numbers (the question formula leads the reference list); one person and one impossible act (a 61-year-old farmer in overalls enters an 875 km race) and a sharp reversal (left far behind by day, he passes the sleeping athletes at night and wins by ten hours)"
   }
  ]
 }

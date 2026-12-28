@@ -1,6 +1,6 @@
 {
- "at": 1798409630.9080937,
- "date": "2026-12-28",
+ "at": 1798495978.163732,
+ "date": "2026-12-29",
  "channels": [
   {
    "label": "@spiritualstoriees (videos)",
@@ -8,8 +8,8 @@
    "name": "Spiritual Stories",
    "tab": "videos",
    "n": 5,
-   "median": 6200,
-   "best": 276000
+   "median": 6300,
+   "best": 279000
   },
   {
    "label": "@MotaToons07 (videos)",
@@ -17,8 +17,8 @@
    "name": "MotaToons",
    "tab": "videos",
    "n": 13,
-   "median": 6000,
-   "best": 66000
+   "median": 6100,
+   "best": 68000
   },
   {
    "label": "@iip (videos)",
@@ -54,7 +54,7 @@
    "tab": "videos",
    "n": 30,
    "median": 2300,
-   "best": 529000
+   "best": 530000
   },
   {
    "label": "@indianmonk (videos)",
@@ -79,19 +79,19 @@
    "handle": "anukathasofficial",
    "name": "AnukathasOfficial",
    "tab": "videos",
-   "n": 22,
+   "n": 23,
    "median": 2100,
    "best": 152000
   }
  ],
- "videos": 347,
+ "videos": 348,
  "top": [
   {
    "channel": "@yugas-stories (videos)",
    "title": "Lord Ram Followed Every Rule, Krishna Broke Them All. WHY?",
-   "views": 529000,
+   "views": 530000,
    "median": 2300,
-   "multiple": 230.0,
+   "multiple": 230.43,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=V9iEwBdAj2E"
   },
@@ -123,6 +123,15 @@
    "url": "https://www.youtube.com/watch?v=4J1xeNmFZDI"
   },
   {
+   "channel": "@yugas-stories (videos)",
+   "title": "Why Shiva Destroys What Vishnu Protects",
+   "views": 164000,
+   "median": 2300,
+   "multiple": 71.3,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=iEXh0uC8FhA"
+  },
+  {
    "channel": "@theknowledgestream (videos)",
    "title": "Garuda: The Bird Who Challenged the Gods",
    "views": 997000,
@@ -130,15 +139,6 @@
    "multiple": 71.21,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=nokQ0NQ5rD0"
-  },
-  {
-   "channel": "@yugas-stories (videos)",
-   "title": "Why Shiva Destroys What Vishnu Protects",
-   "views": 163000,
-   "median": 2300,
-   "multiple": 70.87,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=iEXh0uC8FhA"
   },
   {
    "channel": "@indianmonk (videos)",
@@ -161,18 +161,18 @@
   {
    "channel": "@spiritualstoriees (videos)",
    "title": "The Real Krishna Is Scarier Than You Think",
-   "views": 276000,
-   "median": 6200,
-   "multiple": 44.52,
+   "views": 279000,
+   "median": 6300,
+   "multiple": 44.29,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=kDBdNu3Fp1o"
   },
   {
    "channel": "@theknowledgestream (videos)",
    "title": "Why Does Everyone Fear Shani Dev?",
-   "views": 469000,
+   "views": 472000,
    "median": 14000,
-   "multiple": 33.5,
+   "multiple": 33.71,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=0emcDAwQmyM"
   },
@@ -216,8 +216,8 @@
    "channel": "@spiritualstoriees (videos)",
    "title": "The Original Mahabharat Is TOO Brutal to Adapt",
    "views": 146000,
-   "median": 6200,
-   "multiple": 23.55,
+   "median": 6300,
+   "multiple": 23.17,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=BvTEg3iz3qE"
   },
@@ -229,6 +229,15 @@
    "multiple": 20.43,
    "formula": "The Clock",
    "url": "https://www.youtube.com/watch?v=sJQHbd_UgaU"
+  },
+  {
+   "channel": "@anukathasofficial (videos)",
+   "title": "Why Even Shiva Couldn't Resist Mohini Avatar? Samudra Manthan",
+   "views": 41000,
+   "median": 2100,
+   "multiple": 19.52,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=IS5EzCxFmtM"
   },
   {
    "channel": "@indianmonk (videos)",
@@ -260,20 +269,11 @@
   {
    "channel": "@theknowledgestream (videos)",
    "title": "The Strangest God in India: The Untold Story of Jagannath",
-   "views": 234000,
+   "views": 243000,
    "median": 14000,
-   "multiple": 16.71,
+   "multiple": 17.36,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=6U1L4SKQxuo"
-  },
-  {
-   "channel": "@anukathasofficial (videos)",
-   "title": "Why Even Shiva Couldn't Resist Mohini Avatar? Samudra Manthan",
-   "views": 35000,
-   "median": 2100,
-   "multiple": 16.67,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=IS5EzCxFmtM"
   },
   {
    "channel": "@anukathasofficial (videos)",
@@ -332,9 +332,9 @@
   {
    "channel": "@MotaToons07 (videos)",
    "title": "The Moon God Who Took His Guru's Wife",
-   "views": 66000,
-   "median": 6000,
-   "multiple": 11.0,
+   "views": 68000,
+   "median": 6100,
+   "multiple": 11.15,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=R9uLrw54kQY"
   },
@@ -474,6 +474,15 @@
    "url": "https://www.youtube.com/watch?v=7_zgHcvbD3Q"
   },
   {
+   "channel": "@yugas-stories (videos)",
+   "title": "WHO CAME FIRST? Brahma, Vishnu or Shiva?",
+   "views": 13000,
+   "median": 2300,
+   "multiple": 5.65,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=-1wlYZaj0AA"
+  },
+  {
    "channel": "@indianmonk (videos)",
    "title": "Adi Shakti | The power of the primordial God Mother | The Energy of the Cosmos",
    "views": 482000,
@@ -483,6 +492,15 @@
    "url": "https://www.youtube.com/watch?v=xHGOjdmPNgQ"
   },
   {
+   "channel": "@faithvsfact-en (videos)",
+   "title": "What the Puranas Say About Kalki's Last Battle",
+   "views": 908000,
+   "median": 166000,
+   "multiple": 5.47,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=WrEtBhokeE0"
+  },
+  {
    "channel": "@indianmonk (videos)",
    "title": "What Is The Difference Between Asura And Rakshasa ?",
    "views": 465000,
@@ -490,15 +508,6 @@
    "multiple": 5.41,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=pmG4A_4hzug"
-  },
-  {
-   "channel": "@faithvsfact-en (videos)",
-   "title": "What the Puranas Say About Kalki's Last Battle",
-   "views": 897000,
-   "median": 166000,
-   "multiple": 5.4,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=WrEtBhokeE0"
   },
   {
    "channel": "@iip (videos)",
@@ -526,22 +535,13 @@
    "multiple": 5.09,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=tyqBtyVjxjQ"
-  },
-  {
-   "channel": "@indianmonk (videos)",
-   "title": "Proof of Interstellar Time Travel In Hinduism",
-   "views": 435000,
-   "median": 86000,
-   "multiple": 5.06,
-   "formula": "The Receipt",
-   "url": "https://www.youtube.com/watch?v=Kd2EOfWTHBk"
   }
  ],
  "formulas": {
-  "The Question": 24,
+  "The Question": 25,
   "Unclassified": 21,
   "The Clock": 2,
-  "The Receipt": 2,
+  "The Receipt": 1,
   "The List": 1
  }
 }
