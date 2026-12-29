@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -211,7 +211,7 @@
    "date": "2026-12-15",
    "format": "short",
    "style": "lightbox",
-   "source": "Real life (K\u00e1roly Tak\u00e1cs, Hungary; Olympic gold in London 1948 and Helsinki 1952), checked against Olympics.com, Olympedia and the International Paralympic Committee",
+   "source": "Real life (Károly Takács, Hungary; Olympic gold in London 1948 and Helsinki 1952), checked against Olympics.com, Olympedia and the International Paralympic Committee",
    "story": "The Shooter Who Won Gold With His Other Hand",
    "voice": "af_bella",
    "title": "He Lost His Shooting Hand... Then Won 2 Olympic Golds",
@@ -374,6 +374,18 @@
    "status": "made 2026-12-29 and sent for review; NOT uploaded: Zapier's YouTube upload returned 429 (Too Many Requests) three times over 6 minutes (the channel check worked; no upload has gone through since 2026-12-22), so no private draft exists",
    "youtube_id": "",
    "viral_pattern": "question title with two numbers (the question formula leads the reference list); one person and one impossible act (a 61-year-old farmer in overalls enters an 875 km race) and a sharp reversal (left far behind by day, he passes the sleeping athletes at night and wins by ten hours)"
+  },
+  {
+   "date": "2026-12-30",
+   "format": "long",
+   "style": "lightbox",
+   "source": "Ramayana (Valmiki, Aranya Kanda 74: Shabari at Matanga's hermitage by Lake Pampa; the tasted berries come from later tellings: Balaram Das's Odia Ramayana, 15th century, and Priyadas's Braj commentary, 18th century), checked against the prose translation of Aranya Kanda 74 on sanskritdocuments.org (valmikiramayan.net), Wikipedia (Shabari) and Devdutt Pattanaik's article on the tasted berries",
+   "story": "Shabari and the Tasted Berries",
+   "voice": "af_bella",
+   "title": "Why Did Rama Eat 1 Old Woman's Half-Eaten Berries?",
+   "status": "uploaded private 2026-12-30, sent for review (the first upload to go through since 2026-12-22)",
+   "youtube_id": "kDDRavam3WA",
+   "viral_pattern": "why-question title with a number (the question formula leads the reference list); one impossible act (a prince eats food someone has already bitten) and a sharp reversal (the bitten berries are the proof of her care, not an insult)"
   }
  ]
 }
