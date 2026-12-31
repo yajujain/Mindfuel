@@ -1,5 +1,5 @@
 {
- "next_voice": "bm_fable",
+ "next_voice": "af_bella",
  "videos": [
   {
    "date": "2026-12-01",
@@ -386,6 +386,18 @@
    "status": "uploaded private 2026-12-30, sent for review (the first upload to go through since 2026-12-22)",
    "youtube_id": "kDDRavam3WA",
    "viral_pattern": "why-question title with a number (the question formula leads the reference list); one impossible act (a prince eats food someone has already bitten) and a sharp reversal (the bitten berries are the proof of her care, not an insult)"
+  },
+  {
+   "date": "2027-01-01",
+   "format": "long",
+   "style": "lightbox",
+   "source": "Folk tale, East Asia (Japan: Kasa Jizo, the straw-hat Jizo, a New Year tale of the snow country, Tohoku and Niigata), checked against Wikipedia (Kasa Jizo) and the telling in Highlighting Japan (Government of Japan, December 2014); the ending of the Kids Web Japan telling was also read",
+   "story": "Kasa Jizo: the old man, five straw hats and six stone statues",
+   "voice": "bm_fable",
+   "title": "Why Did 6 Stone Statues Visit a Poor Man on New Year's Eve?",
+   "status": "uploaded private 2027-01-01, sent for review",
+   "youtube_id": "TxvspulIATI",
+   "viral_pattern": "why-question title with a number (the question formula leads the reference list); one impossible act (stone statues walk through the snow) and a sharp reversal (the man who came home with nothing wakes to a feast); a New Year's Day special"
   }
  ]
 }

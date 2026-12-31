@@ -1,6 +1,6 @@
 {
- "at": 1798582523.843956,
- "date": "2026-12-30",
+ "at": 1798755636.8040485,
+ "date": "2027-01-01",
  "channels": [
   {
    "label": "@spiritualstoriees (videos)",
@@ -9,16 +9,16 @@
    "tab": "videos",
    "n": 5,
    "median": 6300,
-   "best": 281000
+   "best": 286000
   },
   {
    "label": "@MotaToons07 (videos)",
    "handle": "MotaToons07",
    "name": "MotaToons",
    "tab": "videos",
-   "n": 13,
-   "median": 6200,
-   "best": 70000
+   "n": 14,
+   "median": 5750,
+   "best": 74000
   },
   {
    "label": "@iip (videos)",
@@ -34,17 +34,17 @@
    "handle": "theknowledgestream",
    "name": "The Knowledge Stream",
    "tab": "videos",
-   "n": 33,
+   "n": 34,
    "median": 14000,
-   "best": 998000
+   "best": 999000
   },
   {
    "label": "@faithvsfact-en (videos)",
    "handle": "faithvsfact-en",
    "name": "FaithvsFact",
    "tab": "videos",
-   "n": 52,
-   "median": 160500,
+   "n": 51,
+   "median": 168000,
    "best": 1700000
   },
   {
@@ -53,8 +53,8 @@
    "name": "Yugas",
    "tab": "videos",
    "n": 30,
-   "median": 2300,
-   "best": 531000
+   "median": 2350,
+   "best": 534000
   },
   {
    "label": "@indianmonk (videos)",
@@ -62,7 +62,7 @@
    "name": "Indian Monk",
    "tab": "videos",
    "n": 150,
-   "median": 80500,
+   "median": 75000,
    "best": 4100000
   },
   {
@@ -84,23 +84,23 @@
    "best": 152000
   }
  ],
- "videos": 351,
+ "videos": 352,
  "top": [
   {
    "channel": "@yugas-stories (videos)",
    "title": "Lord Ram Followed Every Rule, Krishna Broke Them All. WHY?",
-   "views": 531000,
-   "median": 2300,
-   "multiple": 230.87,
+   "views": 534000,
+   "median": 2350,
+   "multiple": 227.23,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=V9iEwBdAj2E"
   },
   {
    "channel": "@yugas-stories (videos)",
    "title": "Krishna's REAL Vishwaroop - Far More Terrifying Than TV Shows",
-   "views": 365000,
-   "median": 2300,
-   "multiple": 158.7,
+   "views": 366000,
+   "median": 2350,
+   "multiple": 155.74,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=sccWnzucWhg"
   },
@@ -114,20 +114,11 @@
    "url": "https://www.youtube.com/watch?v=CtpycvDWJBY"
   },
   {
-   "channel": "@yugas-stories (videos)",
-   "title": "Why Shiva Destroys What Vishnu Protects",
-   "views": 164000,
-   "median": 2300,
-   "multiple": 71.3,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=iEXh0uC8FhA"
-  },
-  {
    "channel": "@theknowledgestream (videos)",
    "title": "Garuda: The Bird Who Challenged the Gods",
-   "views": 998000,
+   "views": 999000,
    "median": 14000,
-   "multiple": 71.29,
+   "multiple": 71.36,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=nokQ0NQ5rD0"
   },
@@ -141,38 +132,38 @@
    "url": "https://www.youtube.com/watch?v=4J1xeNmFZDI"
   },
   {
+   "channel": "@yugas-stories (videos)",
+   "title": "Why Shiva Destroys What Vishnu Protects",
+   "views": 166000,
+   "median": 2350,
+   "multiple": 70.64,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=iEXh0uC8FhA"
+  },
+  {
    "channel": "@indianmonk (videos)",
    "title": "How The Universe Was Created According To Hinduism?",
    "views": 4100000,
-   "median": 80500,
-   "multiple": 50.93,
+   "median": 75000,
+   "multiple": 54.67,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=ILY3Q5AxPbc"
   },
   {
    "channel": "@spiritualstoriees (videos)",
    "title": "The Real Krishna Is Scarier Than You Think",
-   "views": 281000,
+   "views": 286000,
    "median": 6300,
-   "multiple": 44.6,
+   "multiple": 45.4,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=kDBdNu3Fp1o"
-  },
-  {
-   "channel": "@theknowledgestream (videos)",
-   "title": "Why Does Everyone Fear Shani Dev?",
-   "views": 477000,
-   "median": 14000,
-   "multiple": 34.07,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=0emcDAwQmyM"
   },
   {
    "channel": "@indianmonk (videos)",
    "title": "Why Lord Shiva Worshipped In The Form Of Lingam?",
    "views": 2700000,
-   "median": 80500,
-   "multiple": 33.54,
+   "median": 75000,
+   "multiple": 36.0,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=rJsB9a8HxcM"
   },
@@ -180,17 +171,26 @@
    "channel": "@indianmonk (videos)",
    "title": "Why Lord Shiva Defeated Lord Narasimha?",
    "views": 2600000,
-   "median": 80500,
-   "multiple": 32.3,
+   "median": 75000,
+   "multiple": 34.67,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=9x2gvhGPGXA"
+  },
+  {
+   "channel": "@theknowledgestream (videos)",
+   "title": "Why Does Everyone Fear Shani Dev?",
+   "views": 483000,
+   "median": 14000,
+   "multiple": 34.5,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=0emcDAwQmyM"
   },
   {
    "channel": "@indianmonk (videos)",
    "title": "Who Is Kalki Avatar?  The Apocalyptic Horse Rider",
    "views": 2100000,
-   "median": 80500,
-   "multiple": 26.09,
+   "median": 75000,
+   "multiple": 28.0,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=WKa11G1Jpfs"
   },
@@ -204,6 +204,15 @@
    "url": "https://www.youtube.com/watch?v=-5Y3zS6otdE"
   },
   {
+   "channel": "@anukathasofficial (videos)",
+   "title": "Why Even Shiva Couldn't Resist Mohini Avatar? Samudra Manthan",
+   "views": 51000,
+   "median": 2150,
+   "multiple": 23.72,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=IS5EzCxFmtM"
+  },
+  {
    "channel": "@spiritualstoriees (videos)",
    "title": "The Original Mahabharat Is TOO Brutal to Adapt",
    "views": 147000,
@@ -213,49 +222,31 @@
    "url": "https://www.youtube.com/watch?v=BvTEg3iz3qE"
   },
   {
-   "channel": "@anukathasofficial (videos)",
-   "title": "Why Even Shiva Couldn't Resist Mohini Avatar? Samudra Manthan",
-   "views": 46000,
-   "median": 2150,
-   "multiple": 21.4,
+   "channel": "@indianmonk (videos)",
+   "title": "Why Mount Kailash Is Unclimbed? Lord Shiva's Mount Kailash Mystery",
+   "views": 1600000,
+   "median": 75000,
+   "multiple": 21.33,
    "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=IS5EzCxFmtM"
+   "url": "https://www.youtube.com/watch?v=0DLWW-_VN9Y"
   },
   {
    "channel": "@yugas-stories (videos)",
    "title": "All 10 Avatars of Lord Vishnu in 10 minutes l Dashavatara",
-   "views": 47000,
-   "median": 2300,
+   "views": 48000,
+   "median": 2350,
    "multiple": 20.43,
    "formula": "The Clock",
    "url": "https://www.youtube.com/watch?v=sJQHbd_UgaU"
   },
   {
-   "channel": "@indianmonk (videos)",
-   "title": "Why Mount Kailash Is Unclimbed? Lord Shiva's Mount Kailash Mystery",
-   "views": 1600000,
-   "median": 80500,
-   "multiple": 19.88,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=0DLWW-_VN9Y"
-  },
-  {
    "channel": "@theknowledgestream (videos)",
    "title": "The Strangest God in India: The Untold Story of Jagannath",
-   "views": 251000,
+   "views": 264000,
    "median": 14000,
-   "multiple": 17.93,
+   "multiple": 18.86,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=6U1L4SKQxuo"
-  },
-  {
-   "channel": "@yugas-stories (videos)",
-   "title": "TV Hanuman vs REAL Hanuman: What Does Hindu Scripture Actually Say?",
-   "views": 40000,
-   "median": 2300,
-   "multiple": 17.39,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=XTERsfyLKTQ"
   },
   {
    "channel": "@anukathasofficial (videos)",
@@ -267,6 +258,15 @@
    "url": "https://www.youtube.com/watch?v=eDkwY49z1Z0"
   },
   {
+   "channel": "@yugas-stories (videos)",
+   "title": "TV Hanuman vs REAL Hanuman: What Does Hindu Scripture Actually Say?",
+   "views": 40000,
+   "median": 2350,
+   "multiple": 17.02,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=XTERsfyLKTQ"
+  },
+  {
    "channel": "@anukathasofficial (videos)",
    "title": "Only Rama and Shiva Have This Power | Beyond Brahmastra",
    "views": 35000,
@@ -274,6 +274,15 @@
    "multiple": 16.28,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=GMaAAIH1Vw0"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "Proof of Multiverse In Ramayana - Explained",
+   "views": 1200000,
+   "median": 75000,
+   "multiple": 16.0,
+   "formula": "The Receipt",
+   "url": "https://www.youtube.com/watch?v=TmDjhVYpTqs"
   },
   {
    "channel": "@theknowledgestream (videos)",
@@ -286,19 +295,10 @@
   },
   {
    "channel": "@indianmonk (videos)",
-   "title": "Proof of Multiverse In Ramayana - Explained",
-   "views": 1200000,
-   "median": 80500,
-   "multiple": 14.91,
-   "formula": "The Receipt",
-   "url": "https://www.youtube.com/watch?v=TmDjhVYpTqs"
-  },
-  {
-   "channel": "@indianmonk (videos)",
    "title": "Lord Hanuman Witnesses the Multiverse of the Ramayana",
    "views": 1000000,
-   "median": 80500,
-   "multiple": 12.42,
+   "median": 75000,
+   "multiple": 13.33,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=WW99lvWVE4Y"
   },
@@ -306,8 +306,8 @@
    "channel": "@indianmonk (videos)",
    "title": "The Mighty Warrior Who Could End the Mahabharata War In 60 Seconds - Barbarika",
    "views": 1000000,
-   "median": 80500,
-   "multiple": 12.42,
+   "median": 75000,
+   "multiple": 13.33,
    "formula": "The Clock",
    "url": "https://www.youtube.com/watch?v=dcPAVQ-2XNo"
   },
@@ -315,46 +315,46 @@
    "channel": "@indianmonk (videos)",
    "title": "When Lord Krishna Explained Multiverse To Lord Brahma",
    "views": 1000000,
-   "median": 80500,
-   "multiple": 12.42,
+   "median": 75000,
+   "multiple": 13.33,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=Gcmzxeag7M8"
   },
   {
    "channel": "@MotaToons07 (videos)",
    "title": "The Moon God Who Took His Guru's Wife",
-   "views": 70000,
-   "median": 6200,
-   "multiple": 11.29,
+   "views": 74000,
+   "median": 5750,
+   "multiple": 12.87,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=R9uLrw54kQY"
-  },
-  {
-   "channel": "@faithvsfact-en (videos)",
-   "title": "Why Didn't Parshuram Kill Ravan?",
-   "views": 1700000,
-   "median": 160500,
-   "multiple": 10.59,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=7GQ7L2ISORQ"
   },
   {
    "channel": "@indianmonk (videos)",
    "title": "Dashavatar & Darwin's Theory Of Evolution",
    "views": 852000,
-   "median": 80500,
-   "multiple": 10.58,
+   "median": 75000,
+   "multiple": 11.36,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=uyhM1cXJjRQ"
   },
   {
-   "channel": "@yugas-stories (videos)",
-   "title": "How Did Krishna Die? The Hunter, The Foot, The Curse",
-   "views": 23000,
-   "median": 2300,
-   "multiple": 10.0,
+   "channel": "@faithvsfact-en (videos)",
+   "title": "Why Didn't Parshuram Kill Ravan?",
+   "views": 1700000,
+   "median": 168000,
+   "multiple": 10.12,
    "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=ma0yj1J2VaA"
+   "url": "https://www.youtube.com/watch?v=7GQ7L2ISORQ"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "Strange Similarities Between Hindu And Greek Mythology",
+   "views": 736000,
+   "median": 75000,
+   "multiple": 9.81,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=zODsuoCsjpI"
   },
   {
    "channel": "@iip (videos)",
@@ -366,31 +366,40 @@
    "url": "https://www.youtube.com/watch?v=c4RN55MekaU"
   },
   {
-   "channel": "@faithvsfact-en (videos)",
-   "title": "The Original Ramayana Is TOO Brutal to Adapt",
-   "views": 1500000,
-   "median": 160500,
-   "multiple": 9.35,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=5nGDdsKeQZ8"
-  },
-  {
-   "channel": "@indianmonk (videos)",
-   "title": "Strange Similarities Between Hindu And Greek Mythology",
-   "views": 736000,
-   "median": 80500,
-   "multiple": 9.14,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=zODsuoCsjpI"
+   "channel": "@yugas-stories (videos)",
+   "title": "How Did Krishna Die? The Hunter, The Foot, The Curse",
+   "views": 23000,
+   "median": 2350,
+   "multiple": 9.79,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=ma0yj1J2VaA"
   },
   {
    "channel": "@indianmonk (videos)",
    "title": "Surya Siddhanta, 2 Million Years old Book on Astronomy",
    "views": 692000,
-   "median": 80500,
-   "multiple": 8.6,
+   "median": 75000,
+   "multiple": 9.23,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=Bm3Oixy4YMs"
+  },
+  {
+   "channel": "@faithvsfact-en (videos)",
+   "title": "The Original Ramayana Is TOO Brutal to Adapt",
+   "views": 1500000,
+   "median": 168000,
+   "multiple": 8.93,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=5nGDdsKeQZ8"
+  },
+  {
+   "channel": "@yugas-stories (videos)",
+   "title": "WHO CAME FIRST? Brahma, Vishnu or Shiva?",
+   "views": 20000,
+   "median": 2350,
+   "multiple": 8.51,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=-1wlYZaj0AA"
   },
   {
    "channel": "@anukathasofficial (videos)",
@@ -402,40 +411,40 @@
    "url": "https://www.youtube.com/watch?v=CKWwYqjSgus"
   },
   {
-   "channel": "@faithvsfact-en (videos)",
-   "title": "The Original Mahabharat Is TOO Brutal to Adapt",
-   "views": 1300000,
-   "median": 160500,
-   "multiple": 8.1,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=go9Um4hxHkg"
-  },
-  {
    "channel": "@indianmonk (videos)",
    "title": "Who Are The Saptarishi? Seven Celestial Sages",
    "views": 596000,
-   "median": 80500,
-   "multiple": 7.4,
+   "median": 75000,
+   "multiple": 7.95,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=5TRapznlkG8"
-  },
-  {
-   "channel": "@yugas-stories (videos)",
-   "title": "Madhu and Kaitabh: The Two Demons Who Challenged Lord Vishnu",
-   "views": 17000,
-   "median": 2300,
-   "multiple": 7.39,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=N9FS2NpiFJk"
   },
   {
    "channel": "@indianmonk (videos)",
    "title": "What is Astra and What Happened To The Knowledge of Astra After Mahabharata?",
    "views": 591000,
-   "median": 80500,
-   "multiple": 7.34,
+   "median": 75000,
+   "multiple": 7.88,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=Mp6vhmn5qH4"
+  },
+  {
+   "channel": "@faithvsfact-en (videos)",
+   "title": "The Original Mahabharat Is TOO Brutal to Adapt",
+   "views": 1300000,
+   "median": 168000,
+   "multiple": 7.74,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=go9Um4hxHkg"
+  },
+  {
+   "channel": "@yugas-stories (videos)",
+   "title": "Madhu and Kaitabh: The Two Demons Who Challenged Lord Vishnu",
+   "views": 17000,
+   "median": 2350,
+   "multiple": 7.23,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=N9FS2NpiFJk"
   },
   {
    "channel": "@theknowledgestream (videos)",
@@ -447,38 +456,20 @@
    "url": "https://www.youtube.com/watch?v=3ERq3n2dxhU"
   },
   {
-   "channel": "@yugas-stories (videos)",
-   "title": "WHO CAME FIRST? Brahma, Vishnu or Shiva?",
-   "views": 16000,
-   "median": 2300,
-   "multiple": 6.96,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=-1wlYZaj0AA"
-  },
-  {
    "channel": "@indianmonk (videos)",
    "title": "Shambhala - The Most Mysterious Land Of Wonders",
    "views": 505000,
-   "median": 80500,
-   "multiple": 6.27,
+   "median": 75000,
+   "multiple": 6.73,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=7_zgHcvbD3Q"
-  },
-  {
-   "channel": "@faithvsfact-en (videos)",
-   "title": "The Original Ramayana Is TOO Brutal to Adapt",
-   "views": 1000000,
-   "median": 160500,
-   "multiple": 6.23,
-   "formula": "Unclassified",
-   "url": "https://www.youtube.com/watch?v=Vh4N3r1XQyw"
   },
   {
    "channel": "@indianmonk (videos)",
    "title": "Adi Shakti | The power of the primordial God Mother | The Energy of the Cosmos",
    "views": 482000,
-   "median": 80500,
-   "multiple": 5.99,
+   "median": 75000,
+   "multiple": 6.43,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=xHGOjdmPNgQ"
   },
@@ -486,26 +477,26 @@
    "channel": "@indianmonk (videos)",
    "title": "What Is The Difference Between Asura And Rakshasa ?",
    "views": 465000,
-   "median": 80500,
-   "multiple": 5.78,
+   "median": 75000,
+   "multiple": 6.2,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=pmG4A_4hzug"
   },
   {
    "channel": "@faithvsfact-en (videos)",
-   "title": "What the Puranas Say About Kalki's Last Battle",
-   "views": 920000,
-   "median": 160500,
-   "multiple": 5.73,
-   "formula": "The Question",
-   "url": "https://www.youtube.com/watch?v=WrEtBhokeE0"
+   "title": "The Original Ramayana Is TOO Brutal to Adapt",
+   "views": 1000000,
+   "median": 168000,
+   "multiple": 5.95,
+   "formula": "Unclassified",
+   "url": "https://www.youtube.com/watch?v=Vh4N3r1XQyw"
   },
   {
    "channel": "@indianmonk (videos)",
    "title": "Why Lord Ram Created Thar Desert in Rajasthan?",
    "views": 439000,
-   "median": 80500,
-   "multiple": 5.45,
+   "median": 75000,
+   "multiple": 5.85,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=sK1T2t5xFLM"
   },
@@ -513,8 +504,8 @@
    "channel": "@indianmonk (videos)",
    "title": "Why Indra is not Worshipped? Why there is no temple for Indra?",
    "views": 438000,
-   "median": 80500,
-   "multiple": 5.44,
+   "median": 75000,
+   "multiple": 5.84,
    "formula": "The Question",
    "url": "https://www.youtube.com/watch?v=tyqBtyVjxjQ"
   },
@@ -522,8 +513,8 @@
    "channel": "@indianmonk (videos)",
    "title": "Proof of Interstellar Time Travel In Hinduism",
    "views": 435000,
-   "median": 80500,
-   "multiple": 5.4,
+   "median": 75000,
+   "multiple": 5.8,
    "formula": "The Receipt",
    "url": "https://www.youtube.com/watch?v=Kd2EOfWTHBk"
   },
@@ -531,10 +522,19 @@
    "channel": "@indianmonk (videos)",
    "title": "Most Powerful Astras/Weapons Used In Mahabharata",
    "views": 432000,
-   "median": 80500,
-   "multiple": 5.37,
+   "median": 75000,
+   "multiple": 5.76,
    "formula": "Unclassified",
    "url": "https://www.youtube.com/watch?v=_1TUCil4o1M"
+  },
+  {
+   "channel": "@indianmonk (videos)",
+   "title": "Why Lord Krishna Never Married Radha?",
+   "views": 422000,
+   "median": 75000,
+   "multiple": 5.63,
+   "formula": "The Question",
+   "url": "https://www.youtube.com/watch?v=B7Hn_6Zw5Vg"
   }
  ],
  "formulas": {
