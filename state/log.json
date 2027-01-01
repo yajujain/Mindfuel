@@ -1,5 +1,5 @@
 {
- "next_voice": "af_bella",
+ "next_voice": "bm_fable",
  "videos": [
   {
    "date": "2026-12-01",
@@ -398,6 +398,18 @@
    "status": "uploaded private 2027-01-01, sent for review",
    "youtube_id": "TxvspulIATI",
    "viral_pattern": "why-question title with a number (the question formula leads the reference list); one impossible act (stone statues walk through the snow) and a sharp reversal (the man who came home with nothing wakes to a feast); a New Year's Day special"
+  },
+  {
+   "date": "2027-01-02",
+   "format": "short",
+   "style": "ukiyoe",
+   "source": "Panchatantra (Book 1: the blue jackal who fell into the dyer's indigo vat), checked against Arthur Ryder's 1925 translation (Wikisource; also on D. L. Ashliman's folktexts page) and two modern retellings; in Ryder the jackal is killed, the Short says only that his reign was over",
+   "story": "The Blue Jackal",
+   "voice": "af_bella",
+   "title": "Why Did a Lion Bow to 1 Blue Jackal?",
+   "status": "uploaded private 2027-01-02, sent for review",
+   "youtube_id": "ND4PrBMiG8E",
+   "viral_pattern": "why-question title with a number (the question formula leads the reference list); one impossible act (a lion bows to a jackal) and a sharp reversal (one howl ends his reign)"
   }
  ]
 }
